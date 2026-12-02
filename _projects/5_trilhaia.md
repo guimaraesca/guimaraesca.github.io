@@ -7,6 +7,7 @@ logo: assets/img/logos/hachura.png
 importance: 1
 theme: t3
 audience: Setor privado
+scale: "JSON Schema de 28 campos · rubrica de 10 dimensões"
 orgs: [hachura, imagimaker]
 ---
 
@@ -30,3 +31,5 @@ orgs: [hachura, imagimaker]
 **Stack.** LLMs · RAG (BGE-m3, BM25, Cross-Encoder) · sqlite-vec · LoRA/QLoRA · Pydantic · JSON Schema · Python · H5P · SCORM · cmi5 · xAPI
 
 **Síntese.** IA generativa em produto educacional precisa de **governança embutida no pipeline** — esquema, fonte, rubrica e revisão — para que velocidade não custe qualidade nem rastreabilidade.
+
+{% include case-nav.liquid %}

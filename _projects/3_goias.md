@@ -7,6 +7,7 @@ logo: assets/img/logos/sapien.png
 importance: 2
 theme: t3
 audience: Terceiro setor
+scale: "246 municípios · 10 regiões · 3 cenários até 2050"
 orgs: [sapien]
 ---
 
@@ -32,3 +33,5 @@ orgs: [sapien]
 **Stack.** Python · R · Looker · séries temporais (Holt, ARIMA)
 
 **Síntese.** Dados educacionais, demográficos e de trabalho **lidos juntos, no território**, viram base de planejamento com um horizonte de 25 anos.
+
+{% include case-nav.liquid %}

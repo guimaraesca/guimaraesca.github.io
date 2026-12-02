@@ -7,6 +7,7 @@ logo: assets/img/logos/unibanco.png
 importance: 2
 theme: t1
 audience: Terceiro setor
+scale: "6 redes estaduais · 3.000+ escolas · ~120 mil usuários"
 orgs: [unibanco]
 ---
 
@@ -42,3 +43,5 @@ orgs: [unibanco]
 **Stack.** GCP BigQuery · Apache Parquet · Python (Pandas, Scikit-learn) · R · SQL avançado · Looker · Power BI
 
 **Síntese.** Um produto de dados só gera valor quando vira **rotina de gestão**. Por isso a engenharia, o modelo e a formação foram tratados como uma única entrega.
+
+{% include case-nav.liquid %}

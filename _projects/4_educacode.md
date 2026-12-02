@@ -7,6 +7,7 @@ logo: assets/img/logos/oei.png
 importance: 1
 theme: t2
 audience: Governos
+scale: "40 escolas · 50 clubes de programação"
 orgs: [oei, recife]
 ---
 
@@ -32,3 +33,5 @@ orgs: [oei, recife]
 **Stack.** Moodle/EducaRec · Scratch Jr · Scratch · micro:bit · Tinkercad · Arduino · Fritzing · Python · Teachable Machine · Power BI
 
 **Síntese.** Uma política de educação digital vira prática quando **currículo, formação, recurso e indicador são desenhados juntos** — com um índice próprio para medir progresso.
+
+{% include case-nav.liquid %}

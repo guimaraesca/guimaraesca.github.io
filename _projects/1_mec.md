@@ -7,6 +7,7 @@ logo: assets/img/logos/mec.png
 importance: 1
 theme: t1
 audience: Governos
+scale: "~20,7 mi matrículas · ~32,7 mil escolas"
 orgs: [mec, unesco]
 ---
 
@@ -40,3 +41,5 @@ orgs: [mec, unesco]
 **Stack e referenciais.** Python · SQL · GCP BigQuery · e-PING · DAMA-DMBOK · ISO/IEC 38500 · COBIT 2019 · ITIL 4 · PMBOK 7 · LGPD/RIPD
 
 **Síntese.** Governança, aqui, foi menos documento e mais **ritual de decisão**: critério explícito, risco visível e backlog priorizado — o que torna um sistema nacional administrável durante a mudança.
+
+{% include case-nav.liquid %}

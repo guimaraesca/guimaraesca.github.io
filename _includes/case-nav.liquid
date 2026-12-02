@@ -1,0 +1,18 @@
+{%- assign fr = "" -%}{%- assign fid = "" -%}
+{%- case page.theme -%}
+{%- when "t1" -%}{%- assign fr = "Transformação Digital" -%}{%- assign fid = "transformacao-digital" -%}
+{%- when "t2" -%}{%- assign fr = "Educação" -%}{%- assign fid = "educacao" -%}
+{%- when "t3" -%}{%- assign fr = "Inovação" -%}{%- assign fid = "inovacao" -%}
+{%- endcase -%}
+<style>
+.case-nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin:1.8rem 0 .4rem;padding-top:1rem;border-top:1px solid rgba(127,127,127,.2)}
+.case-nav a{font-family:var(--mono,ui-monospace,monospace);font-size:.74rem;letter-spacing:.03em;text-decoration:none}
+.case-nav .cn-b{color:inherit;opacity:.75}
+.case-nav .cn-b:hover{opacity:1}
+.case-nav .cn-c{background:#DC2A17;color:#fff!important;padding:8px 15px;border-radius:999px}
+.case-nav .cn-c:hover{opacity:.88}
+</style>
+<nav class="case-nav" aria-label="Navegação do case">
+  {% if fid != "" %}<a class="cn-b" href="{{ '/consultoria/' | relative_url }}#{{ fid }}">← {{ fr }}: outros cases e experiências</a>{% else %}<a class="cn-b" href="{{ '/' | relative_url }}#trajetoria">← Trajetória</a>{% endif %}
+  <a class="cn-c" href="mailto:carlosarturguimaraes@protonmail.com?subject={{ page.title | url_encode }}">Conversar sobre um projeto parecido →</a>
+</nav>

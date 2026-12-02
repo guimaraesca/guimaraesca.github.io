@@ -65,22 +65,51 @@ html[data-theme="dark"] .ftab[aria-selected="true"] b,html[data-theme="dark"] .f
 .ed{margin:0 0 8px 142px;padding:7px 10px;border-left:2px solid var(--c);background:rgba(127,127,127,.06);border-radius:0 8px 8px 0;font-size:.76rem;line-height:1.5}
 .ed p{margin:0 0 3px}
 .cvl{font-family:var(--mono,ui-monospace,monospace);font-size:.6rem;letter-spacing:.05em;text-transform:uppercase}
+/* filtro por público */
+.aud-f{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 .9rem}
+.aud-f span{font-family:var(--mono,ui-monospace,monospace);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-right:2px}
+.af{all:unset;cursor:pointer;font-size:.76rem;border:1px solid rgba(127,127,127,.35);border-radius:999px;padding:4px 12px}
+.af:hover{border-color:#DC2A17}
+.af[aria-pressed="true"]{background:#DC2A17;border-color:#DC2A17;color:#fff}
+.af:focus-visible{outline:2px solid #DC2A17;outline-offset:2px}
+.mcell,.crow,.elist li{transition:opacity .2s ease}
+.filtering .dim{opacity:.28}
+.filtering .mcell.hit{box-shadow:0 0 0 2px var(--c)}
+.sc{display:block;font-family:var(--mono,ui-monospace,monospace);font-size:.64rem;letter-spacing:.02em;color:var(--c);margin-top:3px}
 /* modo de trabalho */
 .how{border-top:1px solid rgba(127,127,127,.2);padding-top:1rem}
-.how h2{font-size:1.02rem;font-weight:700;margin:0 0 .6rem}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;margin:0 0 .7rem}
-.step{position:relative;padding:0 12px 0 0}
+.how h2,.talk h2{font-size:1.02rem;font-weight:700;margin:0 0 .7rem}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s;margin:0 0 1.2rem}
+.step{position:relative;border:1px solid rgba(127,127,127,.25);border-radius:10px;padding:11px 13px;display:flex;flex-direction:column;gap:3px}
 .step::before{counter-increment:s;content:"0" counter(s);font-family:var(--mono,ui-monospace,monospace);font-size:.68rem;font-weight:700;color:#DC2A17}
-.step b{display:block;font-size:.88rem;margin:1px 0 2px}
+.step:not(:last-child)::after{content:"\2192";position:absolute;right:-18px;top:50%;transform:translateY(-50%);color:#DC2A17;font-size:1rem}
+.step b{font-size:.9rem}
 .step span{font-size:.76rem;opacity:.75;line-height:1.4}
-.formats{font-size:.84rem;line-height:1.55;opacity:.88;margin:0 0 .4rem}
-.c-cta{font-size:.9rem;margin:0}
-@media(max-width:860px){.ftabs{gap:6px}.ftab{padding:8px 9px}.ftab b{font-size:.8rem;line-height:1.2}.ftab span{display:none}.mgrid,.fproof{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr;gap:10px}}
+.step em{margin-top:auto;padding-top:6px;border-top:1px dashed rgba(127,127,127,.3);font-style:normal;font-size:.72rem;font-weight:600;line-height:1.35}
+/* contato */
+.talk{display:grid;grid-template-columns:1.6fr 1fr;gap:18px;align-items:center;background:rgba(220,42,23,.06);border:1px solid rgba(220,42,23,.25);border-radius:12px;padding:16px 18px;margin:.2rem 0 .4rem}
+.talk h2{margin-bottom:.35rem}
+.talk p{font-size:.84rem;line-height:1.55;margin:0 0 .3rem;opacity:.88}
+.talk .note{font-size:.72rem;opacity:.6;margin:0}
+.talk-b{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.talk-b a{text-align:center;font-family:var(--mono,ui-monospace,monospace);font-size:.74rem;padding:9px 14px;border-radius:999px;text-decoration:none!important}
+.tb-p{background:#DC2A17;color:#fff!important}
+.tb-s{border:1.5px solid #DC2A17;color:#DC2A17!important}
+.tb-p:hover,.tb-s:hover{opacity:.86}
+@media(max-width:860px){.talk{grid-template-columns:1fr}.step:not(:last-child)::after{content:"\2193";right:auto;left:50%;top:auto;bottom:-19px;transform:translateX(-50%)}.ftabs{gap:6px}.ftab{padding:8px 9px}.ftab b{font-size:.8rem;line-height:1.2}.ftab span{display:none}.mgrid,.fproof{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:22px}}
 @media(max-width:520px){.ed{margin-left:0}.elist summary{grid-template-columns:108px 1fr 14px}}
 @media(prefers-reduced-motion:reduce){.pz{transition:none}}
 </style>
 
-<p class="c-lead">Organizações que lidam com educação vivem o mesmo impasse: informação em abundância, sistemas que não se comunicam e pressão crescente por evidência — agora somada à promessa, e ao risco, da inteligência artificial. Atuo em três frentes, para governos e organismos multilaterais, terceiro setor e setor privado. Em cada uma, os problemas típicos por público e os projetos que comprovam a resposta.</p>
+<p class="c-lead">Para organizações que precisam transformar dado educacional em decisão — com arquitetura confiável, responsabilidade clara sobre cada dado e evidência de resultado, inclusive quando a resposta passa por IA.</p>
+
+<div class="aud-f" role="group" aria-label="Filtrar por público">
+  <span>Para quem:</span>
+  <button type="button" class="af" data-f="" aria-pressed="true">Todos</button>
+  <button type="button" class="af" data-f="Governos" aria-pressed="false">Governos e multilaterais</button>
+  <button type="button" class="af" data-f="Terceiro setor" aria-pressed="false">Terceiro setor</button>
+  <button type="button" class="af" data-f="Setor privado" aria-pressed="false">Setor privado</button>
+</div>
 
 <div class="ftabs" role="tablist" aria-label="Frentes da consultoria">
   <button class="ftab" role="tab" id="tab-td" aria-controls="transformacao-digital" style="--c:#DC2A17"><b>Transformação Digital</b><span>sistemas, dados e governança</span></button>
@@ -93,9 +122,9 @@ html[data-theme="dark"] .ftab[aria-selected="true"] b,html[data-theme="dark"] .f
   <p class="c-q">Seus sistemas conversam entre si? E alguém sabe quem responde por cada dado?</p>
   <p class="c-txt">Na educação, transformação digital é menos tecnologia e mais responsabilidade: quem responde por cada registro, que regras garantem sua qualidade, como plataformas distintas trocam informação sem perda nem duplicidade. Parto de um diagnóstico de maturidade (DAMA-DMBOK, ISO/IEC 38500), desenho matriz de governança, critérios de prontidão e arquitetura, e acompanho a implantação até a rotina se sustentar sem apoio externo.</p>
   <div class="mgrid">
-    <div class="mcell"><span class="pub">Terceiro setor</span><span class="q">"O financiador pergunta pelo impacto, e a resposta está espalhada em planilhas."</span><p>Base única, catálogo de indicadores e painéis de monitoramento para conselhos, doadores e prestação de contas.</p></div>
-    <div class="mcell"><span class="pub">Governos</span><span class="q">"Precisamos migrar um sistema crítico sem parar a operação."</span><p>Fortalecimento de sistemas de informação educacional (EMIS): governança, prontidão, interoperabilidade (e-PING) e LGPD.</p></div>
-    <div class="mcell"><span class="pub">Setor privado</span><span class="q">"Os dados existem, mas não viram produto."</span><p>Arquitetura em nuvem (BigQuery, Parquet), pipelines ETL/ELT e Product Ownership para produtos escaláveis.</p></div>
+    <div class="mcell" data-aud="Terceiro setor"><span class="pub">Terceiro setor</span><span class="q">"O financiador pergunta pelo impacto, e a resposta está espalhada em planilhas."</span><p>Base única, catálogo de indicadores e painéis de monitoramento para conselhos, doadores e prestação de contas.</p></div>
+    <div class="mcell" data-aud="Governos"><span class="pub">Governos</span><span class="q">"Precisamos migrar um sistema crítico sem parar a operação."</span><p>Fortalecimento de sistemas de informação educacional (EMIS): governança, prontidão, interoperabilidade (e-PING) e LGPD.</p></div>
+    <div class="mcell" data-aud="Setor privado"><span class="pub">Setor privado</span><span class="q">"Os dados existem, mas não viram produto."</span><p>Arquitetura em nuvem (BigQuery, Parquet), pipelines ETL/ELT e Product Ownership para produtos escaláveis.</p></div>
   </div>
   {% include fproof.liquid tid="t1" %}
 </section>
@@ -105,9 +134,9 @@ html[data-theme="dark"] .ftab[aria-selected="true"] b,html[data-theme="dark"] .f
   <p class="c-q">A política está escrita. Ela está chegando à sala de aula?</p>
   <p class="c-txt">Entre o documento oficial e a aula há currículo a traduzir, professores a formar, recursos a produzir e resultados a acompanhar — e qualquer elo pode romper a cadeia. Mantenho essa cadeia íntegra: da BNCC Computação a matrizes curriculares, trilhas formativas e instrumentos de avaliação; programas de pensamento computacional com equidade de acesso; coleções do PNLD com alinhamento curricular rastreável.</p>
   <div class="mgrid">
-    <div class="mcell"><span class="pub">Terceiro setor</span><span class="q">"Queremos levar Computação a mais escolas sem perder qualidade."</span><p>Desenho e escala de programas de pensamento computacional, com formação docente baseada em evidência.</p></div>
-    <div class="mcell"><span class="pub">Governos</span><span class="q">"Precisamos transformar a BNCC Computação em currículo, formação e indicador."</span><p>Políticas de educação digital, avaliação de programas — inclusive de redução da evasão — e EPT.</p></div>
-    <div class="mcell"><span class="pub">Setor privado</span><span class="q">"Precisamos de uma coleção aprovável no PNLD, dentro do prazo."</span><p>Produção assistida por IA com governança editorial: aderência à BNCC rastreável e revisão estruturada.</p></div>
+    <div class="mcell" data-aud="Terceiro setor"><span class="pub">Terceiro setor</span><span class="q">"Queremos levar Computação a mais escolas sem perder qualidade."</span><p>Desenho e escala de programas de pensamento computacional, com formação docente baseada em evidência.</p></div>
+    <div class="mcell" data-aud="Governos"><span class="pub">Governos</span><span class="q">"Precisamos transformar a BNCC Computação em currículo, formação e indicador."</span><p>Políticas de educação digital, avaliação de programas — inclusive de redução da evasão — e EPT.</p></div>
+    <div class="mcell" data-aud="Setor privado"><span class="pub">Setor privado</span><span class="q">"Precisamos de uma coleção aprovável no PNLD, dentro do prazo."</span><p>Produção assistida por IA com governança editorial: aderência à BNCC rastreável e revisão estruturada.</p></div>
   </div>
   {% include fproof.liquid tid="t2" %}
 </section>
@@ -117,23 +146,33 @@ html[data-theme="dark"] .ftab[aria-selected="true"] b,html[data-theme="dark"] .f
   <p class="c-q">Antes de escalar a IA, alguém testou se ela é útil, segura e explicável?</p>
   <p class="c-txt">Pilotos enxutos, com evidência desde o primeiro ciclo, e engenharia rigorosa: modelagem preditiva e de cenários para antecipar riscos como a evasão, e motores generativos com recuperação híbrida de documentos, ontologias, rubricas e validação determinística — porque um sistema que não se deixa auditar não deveria entrar na escola.</p>
   <div class="mgrid">
-    <div class="mcell"><span class="pub">Terceiro setor</span><span class="q">"Precisamos provar que o piloto funciona antes de pedir mais recursos."</span><p>Pilotos de baixo custo, learning analytics e telemetria (xAPI) com evidência já no primeiro ciclo.</p></div>
-    <div class="mcell"><span class="pub">Governos</span><span class="q">"Precisamos decidir hoje olhando para 2030 ou 2050."</span><p>Modelagem preditiva e de cenários, IA responsável e explicabilidade para a decisão pública.</p></div>
-    <div class="mcell"><span class="pub">Setor privado</span><span class="q">"Nosso produto de IA generativa alucina, e não conseguimos auditar."</span><p>Motores generativos prontos para produção: RAG híbrido, ontologias, rubricas e validação de saída.</p></div>
+    <div class="mcell" data-aud="Terceiro setor"><span class="pub">Terceiro setor</span><span class="q">"Precisamos provar que o piloto funciona antes de pedir mais recursos."</span><p>Pilotos de baixo custo, learning analytics e telemetria (xAPI) com evidência já no primeiro ciclo.</p></div>
+    <div class="mcell" data-aud="Governos"><span class="pub">Governos</span><span class="q">"Precisamos decidir hoje olhando para 2030 ou 2050."</span><p>Modelagem preditiva e de cenários, IA responsável e explicabilidade para a decisão pública.</p></div>
+    <div class="mcell" data-aud="Setor privado"><span class="pub">Setor privado</span><span class="q">"Nosso produto de IA generativa alucina, e não conseguimos auditar."</span><p>Motores generativos prontos para produção: RAG híbrido, ontologias, rubricas e validação de saída.</p></div>
   </div>
   {% include fproof.liquid tid="t3" %}
 </section>
 
 <section class="how" id="modo-de-trabalho">
   <h2>Modo de trabalho</h2>
-  <div class="steps">
-    <div class="step"><b>Diagnóstico</b><span>Escuta dos atores, leitura de sistemas e bases, mapa de lacunas e riscos.</span></div>
-    <div class="step"><b>Desenho</b><span>Arquitetura, regras de governança, indicadores e teoria da mudança.</span></div>
-    <div class="step"><b>Implantação</b><span>Construção com as equipes, formação e transferência de conhecimento.</span></div>
-    <div class="step"><b>Avaliação</b><span>Indicadores de uso e de resultado, ajustes e relatório final.</span></div>
+  <ol class="steps">
+    <li class="step"><b>Diagnóstico</b><span>Escuta dos atores, leitura de sistemas e bases, mapa de lacunas e riscos.</span><em>Entrega: relatório de maturidade e mapa de riscos</em></li>
+    <li class="step"><b>Desenho</b><span>Arquitetura, regras de governança, indicadores e teoria da mudança.</span><em>Entrega: matriz de governança e plano de implantação</em></li>
+    <li class="step"><b>Implantação</b><span>Construção com as equipes, formação e transferência de conhecimento.</span><em>Entrega: pipelines, painéis ou motor de IA em operação</em></li>
+    <li class="step"><b>Avaliação</b><span>Indicadores de uso e de resultado, ajustes e recomendações.</span><em>Entrega: relatório de avaliação e próximos passos</em></li>
+  </ol>
+</section>
+
+<section class="talk" id="contato">
+  <div>
+    <h2>Vamos conversar sobre o seu projeto</h2>
+    <p>Consultoria individual por produtos, no padrão de termos de referência de organismos internacionais · assessoria técnica contínua · bancas, pareceres e revisão especializada.</p>
+    <p class="note">Os números de escala citados nos cases descrevem os programas, não resultados individuais.</p>
   </div>
-  <p class="formats"><strong>Formatos:</strong> consultoria individual por produtos, no padrão de termos de referência de organismos internacionais; assessoria técnica contínua; bancas, pareceres e revisão especializada. Os números de escala citados nos cases descrevem os programas, não resultados individuais.</p>
-  <p class="c-cta"><strong>Vamos conversar:</strong> <a href="mailto:carlosarturguimaraes@protonmail.com">carlosarturguimaraes@protonmail.com</a></p>
+  <div class="talk-b">
+    <a class="tb-p" href="mailto:carlosarturguimaraes@protonmail.com">carlosarturguimaraes@protonmail.com</a>
+    <a class="tb-s" href="{{ '/cv/' | relative_url }}">Ver CV</a>
+  </div>
 </section>
 
 <script>
@@ -156,5 +195,15 @@ html[data-theme="dark"] .ftab[aria-selected="true"] b,html[data-theme="dark"] .f
     if(el&&panels.indexOf(el)<0){var d=el.querySelector('details');if(d)d.open=true;setTimeout(function(){el.scrollIntoView({block:'center'});},60);}
   }
   window.addEventListener('hashchange',fromHash);fromHash();
+  var fbs=[].slice.call(document.querySelectorAll('.af'));
+  fbs.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');
+    fbs.forEach(function(x){x.setAttribute('aria-pressed',x===b);});
+    document.body.classList.toggle('filtering',!!f);
+    [].slice.call(document.querySelectorAll('[data-aud]')).forEach(function(el){
+      var a=el.getAttribute('data-aud')||'';var hit=!f||a===f;
+      el.classList.toggle('dim',!hit);if(el.classList.contains('mcell'))el.classList.toggle('hit',!!f&&hit);
+    });
+  });});
 })();
 </script>

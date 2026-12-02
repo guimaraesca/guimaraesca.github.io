@@ -7,6 +7,7 @@ logo: assets/img/logos/ufrn.png
 importance: 1
 theme: t4
 audience: Base de origem
+scale: "8 edições do Desafio GamEdu"
 orgs: [imd, ufrn]
 ---
 
@@ -28,3 +29,5 @@ orgs: [imd, ufrn]
 **Publicações relacionadas.** *Arrow* (WIE/SBC, 2019) · PENSA-RN (RBIE e EduComp/SBC, 2021) · revisão sistemática sobre learning analytics e predição de desempenho (Ctrl+E, 2020) — ver a [página de publicações]({{ '/publications/' | relative_url }}).
 
 **Síntese.** Antes dos dados e da IA veio a **sala de aula**: saber como professor e estudante usam a tecnologia é o que mantém meus modelos e painéis presos ao mundo real.
+
+{% include case-nav.liquid %}
