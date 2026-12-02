@@ -47,7 +47,10 @@ nav_order: 2
 .th span{font-size:.74rem;opacity:.65}
 .publications h2.bibliography{display:none}
 .publications ol.bibliography{margin-bottom:0}
-.publications ol.bibliography li{padding:.5rem 0;border-top:1px solid rgba(127,127,127,.12)}
+.publications ol.bibliography li{padding:.35rem 0;border-top:1px solid rgba(127,127,127,.12)}
+.publications .abbr .badge{background:#1b1b4d!important;color:#fff!important;font-family:var(--mono,ui-monospace,monospace);letter-spacing:.04em}
+html[data-theme="dark"] .publications .abbr .badge{background:#3a3a8c!important}
+.publications .row{margin-bottom:0}
 @media(max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}.st.lk{grid-column:span 2;flex-direction:row;flex-wrap:wrap;gap:12px}.pgrid{grid-template-columns:1fr}}
 @media(max-width:480px){.col-card{grid-template-columns:1fr}.col-card > a img{width:84px}}
 </style>
