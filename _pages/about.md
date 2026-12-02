@@ -123,29 +123,7 @@ latest_posts:
 
 <h2 class="sec">Instituições com quem trabalhei</h2>
 
-<div class="ogrid">
-{%- for g in site.data.orggroups -%}
-  <div class="og" style="--span:{{ g.span }}">
-    <p>{{ g.label }}</p>
-    <div class="tiles">
-    {%- for o in site.data.orgs -%}{%- assign key = o[0] -%}{%- assign org = o[1] -%}
-      {%- if org.group == g.key -%}
-      {%- assign target = "" -%}
-      {%- for p in site.projects -%}{%- if target == "" and p.orgs contains key -%}
-        {%- if p.theme == "t4" -%}{%- assign target = p.url | relative_url -%}{%- else -%}{%- assign target = "/consultoria/#c-" | append: p.slug | relative_url -%}{%- endif -%}
-      {%- endif -%}{%- endfor -%}
-      {%- for e in site.data.experiences -%}{%- if target == "" and e.orgs contains key -%}
-        {%- if e.theme == "t4" -%}{%- assign target = "#trajetoria" -%}{%- else -%}{%- assign slug = e.name | slugify: "latin" -%}{%- assign target = "/consultoria/#e-" | append: slug | relative_url -%}{%- endif -%}
-      {%- endif -%}{%- endfor -%}
-      {%- if target == "" -%}{%- assign target = "#trajetoria" -%}{%- endif -%}
-      {%- capture cls -%}{% if org.sq >= 1.75 or g.wide %}w{% endif %}{% if org.tag %} t{% endif %}{%- endcapture -%}
-      <a href="{{ target }}" title="{{ org.name }}" style="--sq:{{ org.sq }}" class="{{ cls | strip }}"><img src="{{ org.logo | relative_url }}" alt="{{ org.name }}" loading="lazy">{% if org.tag %}<span class="tg">{{ org.tag }}</span>{% endif %}</a>
-      {%- endif -%}
-    {%- endfor -%}
-    </div>
-  </div>
-{%- endfor -%}
-</div>
+{% include org-wall.liquid %}
 <p class="olink">Cada logo leva ao case, à experiência ou ao período correspondente. Projetos por frente na <a href="{{ '/consultoria/' | relative_url }}">consultoria</a>.</p>
 
 <h2 class="sec">Formação</h2>

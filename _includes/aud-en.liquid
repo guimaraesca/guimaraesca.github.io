@@ -1,0 +1,1 @@
+{%- case include.a -%}{%- when "Governos" -%}Government{%- when "Terceiro setor" -%}Nonprofit{%- when "Setor privado" -%}Private sector{%- else -%}{{ include.a }}{%- endcase -%}

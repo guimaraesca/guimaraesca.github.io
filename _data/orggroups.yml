@@ -1,6 +1,6 @@
 # Blocos da faixa de instituições (home). span = colunas na grade de 12 (desktop); os logos se distribuem pela largura do bloco
-- {key: gov, label: "Governos e secretarias", span: 9}
-- {key: ter, label: "Terceiro setor", span: 3}
-- {key: multi, label: "Organismos multilaterais", span: 5}
-- {key: priv, label: "Setor privado", span: 7}
-- {key: acad, label: "Universidades e pesquisa", span: 12}
+- {key: gov, label: "Governos e secretarias", label_en: "Governments and education secretariats", span: 9}
+- {key: ter, label: "Terceiro setor", label_en: "Nonprofit sector", span: 3}
+- {key: multi, label: "Organismos multilaterais", label_en: "Multilateral organizations", span: 5}
+- {key: priv, label: "Setor privado", label_en: "Private sector", span: 7}
+- {key: acad, label: "Universidades e pesquisa", label_en: "Universities and research", span: 12}

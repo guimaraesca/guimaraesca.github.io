@@ -7,6 +7,8 @@ logo: assets/img/logos/hachura.png
 importance: 1
 theme: t3
 audience: Setor privado
+description_en: "Generative-AI engine with hybrid RAG, deterministic validation and editorial governance for textbooks."
+scale_en: "28-field JSON Schema · 10-dimension rubric"
 scale: "JSON Schema de 28 campos · rubrica de 10 dimensões"
 orgs: [hachura, imagimaker]
 ---

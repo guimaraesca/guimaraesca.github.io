@@ -7,6 +7,8 @@ logo: assets/img/logos/mec.png
 importance: 1
 theme: t1
 audience: Governos
+description_en: "Governance and technical transition of a national school-management system, up to its insourcing at Dataprev."
+scale_en: "~20.7M enrolments · ~32.7K schools"
 scale: "~20,7 mi matrículas · ~32,7 mil escolas"
 orgs: [mec, unesco]
 ---

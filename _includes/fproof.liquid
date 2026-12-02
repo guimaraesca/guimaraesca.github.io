@@ -1,27 +1,28 @@
-{%- comment -%} Provas de uma frente: cases (peças) + experiências (expansíveis). Parâmetro: tid {%- endcomment -%}
+{%- comment -%} Provas de uma frente: cases (peças) + experiências (expansíveis). Parâmetros: tid, lang ("en" ou vazio) {%- endcomment -%}
+{%- assign en = false -%}{%- if include.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
 {%- assign cs = site.projects | where: "theme", include.tid | sort: "importance" -%}
 {%- assign es = site.data.experiences | where: "theme", include.tid -%}
 <div class="fproof">
   <div class="fcases">
-    <p class="sub">Cases</p>
+    <p class="sub">{% if en %}Case studies{% else %}Cases{% endif %}</p>
     {%- for p in cs -%}
-    <a class="crow" id="c-{{ p.slug }}" data-aud="{{ p.audience }}" href="{{ p.url | relative_url }}" aria-label="Abrir case: {{ p.title }}">
+    <a class="crow" id="c-{{ p.slug }}" data-aud="{{ p.audience }}" href="{{ p.url | relative_url }}" aria-label="{% if en %}Open case (in Portuguese){% else %}Abrir case{% endif %}: {{ p.title }}">
       <span class="pz{% if p.orgs.size > 1 %} duo{% endif %}"><span class="ring"></span>{%- for k in p.orgs -%}{%- assign org = site.data.orgs[k] -%}{% unless forloop.first %}<i></i>{% endunless %}<img src="{{ org.logo | relative_url }}" alt="{{ org.name }}" loading="lazy">{%- endfor -%}</span>
-      <span class="ctx"><span class="ctl">{{ p.title }}</span><span class="cd">{{ p.description }}</span>{% if p.scale %}<span class="sc"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i> {{ p.scale }}</span>{% endif %}{% if p.audience %}<span class="pub">{{ p.audience }}</span>{% endif %}</span>
+      <span class="ctx"><span class="ctl">{{ p.title }}</span><span class="cd">{% if en and p.description_en %}{{ p.description_en }}{% else %}{{ p.description }}{% endif %}</span>{% if p.scale %}<span class="sc"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i> {% if en and p.scale_en %}{{ p.scale_en }}{% else %}{{ p.scale }}{% endif %}</span>{% endif %}{% if p.audience %}<span class="pub">{% if en %}{% include aud-en.liquid a=p.audience %}{% else %}{{ p.audience }}{% endif %}</span>{% endif %}</span>
     </a>
     {%- endfor -%}
   </div>
   {%- if es.size > 0 -%}
   <div class="fexps">
-    <p class="sub">Outras experiências</p>
+    <p class="sub">{% if en %}Other engagements{% else %}Outras experiências{% endif %}</p>
     <ul class="elist">
     {%- for e in es -%}
       <li id="e-{{ e.name | slugify: 'latin' }}" data-aud="{{ e.audience }}"><details>
         <summary>
           <span class="syms">{%- if e.orgs -%}{%- for k in e.orgs -%}{%- assign org = site.data.orgs[k] -%}<span class="sym"><img src="{{ org.logo | relative_url }}" alt="{{ org.name }}" loading="lazy"></span>{%- endfor -%}{%- else -%}<span class="sym"><i class="{{ e.icon }}" aria-hidden="true"></i></span>{%- endif -%}</span>
-          <span class="etx"><span class="en">{{ e.name }}<em>{{ e.period }}</em></span><span class="er">{{ e.role }}{% if e.audience %} · <b>{{ e.audience }}</b>{% endif %}</span></span>
+          <span class="etx"><span class="en">{{ e.name }}<em>{{ e.period }}</em></span><span class="er">{% if en and e.role_en %}{{ e.role_en }}{% else %}{{ e.role }}{% endif %}{% if e.audience %} · <b>{% if en %}{% include aud-en.liquid a=e.audience %}{% else %}{{ e.audience }}{% endif %}</b>{% endif %}</span></span>
         </summary>
-        <div class="ed"><p>{{ e.details }}</p><a class="cvl" href="{{ '/cv/' | relative_url }}">ver no CV →</a></div>
+        <div class="ed"><p>{% if en and e.details_en %}{{ e.details_en }}{% else %}{{ e.details }}{% endif %}</p><a class="cvl" href="{{ '/cv/' | relative_url }}">{% if en %}see CV (Portuguese) →{% else %}ver no CV →{% endif %}</a></div>
       </details></li>
     {%- endfor -%}
     </ul>

@@ -7,6 +7,8 @@ logo: assets/img/logos/sapien.png
 importance: 2
 theme: t3
 audience: Terceiro setor
+description_en: "Human capital, territorial analysis of 246 municipalities and quantitative scenarios to 2050."
+scale_en: "246 municipalities · 10 regions · 3 scenarios to 2050"
 scale: "246 municípios · 10 regiões · 3 cenários até 2050"
 orgs: [sapien]
 ---

@@ -45,6 +45,12 @@
             {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
           {% endfor %}
 
+          {% if page.lang == 'en' %}
+          <!-- Menu em inglês -->
+          <li class="nav-item {% if page.url == '/en/' %}active{% endif %}"><a class="nav-link" href="{{ '/en/' | relative_url }}">about</a></li>
+          <li class="nav-item {% if page.url == '/en/consulting/' %}active{% endif %}"><a class="nav-link" href="{{ '/en/consulting/' | relative_url }}">consulting</a></li>
+          <li class="nav-item {% if page.url == '/en/output/' %}active{% endif %}"><a class="nav-link" href="{{ '/en/output/' | relative_url }}">output</a></li>
+          {% else %}
           <!-- About -->
           <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
             <a class="nav-link" href="{{ '/' | relative_url }}">
@@ -116,9 +122,24 @@
               {% endif %}
             {% endif %}
           {% endfor %}
+          {% endif %}
           <!-- CV como botão (fora das abas) -->
           <li class="nav-item">
             <a class="nav-link nav-cv{% if page.url == '/cv/' %} is-active{% endif %}" href="{{ '/cv/' | relative_url }}">CV</a>
+          </li>
+          <!-- Seletor de idioma -->
+          {%- if page.lang == 'en' -%}
+            {%- assign lang_href = page.alt | default: '/' -%}{%- assign lang_lbl = 'PT' -%}{%- assign lang_t = 'Versão em português' -%}
+          {%- else -%}
+            {%- case page.url -%}
+              {%- when '/consultoria/' -%}{%- assign lang_href = '/en/consulting/' -%}
+              {%- when '/publications/' -%}{%- assign lang_href = '/en/output/' -%}
+              {%- else -%}{%- assign lang_href = '/en/' -%}
+            {%- endcase -%}
+            {%- assign lang_lbl = 'EN' -%}{%- assign lang_t = 'English version' -%}
+          {%- endif %}
+          <li class="nav-item">
+            <a class="nav-link nav-lang" href="{{ lang_href | relative_url }}" title="{{ lang_t }}" hreflang="{% if page.lang == 'en' %}pt-BR{% else %}en{% endif %}"><i class="fa-solid fa-globe" aria-hidden="true"></i> {{ lang_lbl }}</a>
           </li>
           {% if site.search_enabled %}
             <!-- Search -->

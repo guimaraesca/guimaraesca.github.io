@@ -7,6 +7,8 @@ logo: assets/img/logos/unibanco.png
 importance: 2
 theme: t1
 audience: Terceiro setor
+description_en: "Data product for education management in six state networks: pipelines, indicators, dashboards and a dropout-risk model."
+scale_en: "6 state networks · 3,000+ schools · ~120K users"
 scale: "6 redes estaduais · 3.000+ escolas · ~120 mil usuários"
 orgs: [unibanco]
 ---

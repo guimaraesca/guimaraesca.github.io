@@ -7,6 +7,8 @@ logo: assets/img/logos/ufrn.png
 importance: 1
 theme: t4
 audience: Base de origem
+description_en: "Distance learning at scale, digital games, computational thinking and teacher training."
+scale_en: "8 GamEdu Challenge editions"
 scale: "8 edições do Desafio GamEdu"
 orgs: [imd, ufrn]
 ---

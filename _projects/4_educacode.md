@@ -7,6 +7,8 @@ logo: assets/img/logos/oei.png
 importance: 1
 theme: t2
 audience: Governos
+description_en: "From municipal guidelines to a Computing curriculum, with training, resources and progress indicators."
+scale_en: "40 schools · 50 coding clubs"
 scale: "40 escolas · 50 clubes de programação"
 orgs: [oei, recife]
 ---
