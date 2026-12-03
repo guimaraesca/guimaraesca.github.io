@@ -1,5 +1,10 @@
 <style>
-/* tema escuro: acentos azul-marinho e cinza ganham versão legível (inline: o PurgeCSS removia a regra; !important: vence o style="--c" do elemento) */
+/* tema escuro: acentos ganham versão legível (contraste AA sobre o fundo escuro).
+   inline: o PurgeCSS removia a regra; !important: vence o style="--c" do elemento */
+html[data-theme="dark"]{--red:#ff7a6b}
 html[data-theme="dark"] [style*="#1b1b4d"]{--c:#8c9bff!important;--acc:#8c9bff!important}
 html[data-theme="dark"] [style*="#5A5A72"]{--c:#b4b4cc!important;--acc:#b4b4cc!important}
+html[data-theme="dark"] [style*="#DC2A17"]{--c:#ff7a6b!important;--acc:#ff7a6b!important}
+html[data-theme="dark"] [style*="#0E7C86"]{--c:#4fc3cc!important;--acc:#4fc3cc!important}
+html[data-theme="dark"] .ec .ic{color:#14142b}
 </style>

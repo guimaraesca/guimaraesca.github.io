@@ -12,14 +12,14 @@ nav_order: 2
 
 <style>
 .kick{font-size:1.15rem;font-weight:700;line-height:1.35;margin:.1rem 0 .9rem}
-.kick em{font-style:normal;color:#DC2A17}
+.kick em{font-style:normal;color:var(--red,#DC2A17)}
 .stats{display:grid;grid-template-columns:repeat(4,1fr) 1.4fr;gap:10px;margin:0 0 1.1rem}
 .st{border:1px solid rgba(127,127,127,.25);border-radius:11px;padding:10px 12px}
-.st b{display:block;font-size:1.9rem;line-height:1;color:#DC2A17;font-weight:700}
-.st span{display:block;font-family:var(--mono,ui-monospace,monospace);font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;opacity:.65;margin-top:5px}
+.st b{display:block;font-size:1.9rem;line-height:1;color:var(--red,#DC2A17);font-weight:700}
+.st span{display:block;font-family:var(--mono,ui-monospace,monospace);font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;opacity:.75;margin-top:5px}
 .st.lk{display:flex;flex-direction:column;justify-content:center;gap:5px}
 .st.lk a{font-family:var(--mono,ui-monospace,monospace);font-size:.7rem;text-decoration:none;color:inherit;border-bottom:1.5px solid #DC2A17;align-self:flex-start;padding-bottom:1px}
-.st.lk a:hover{color:#DC2A17}
+.st.lk a:hover{color:var(--red,#DC2A17)}
 .pgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin:0 0 1.2rem}
 .col-card{border:1px solid rgba(127,127,127,.28);border-top:4px solid #DC2A17;border-radius:11px;padding:13px 15px;display:grid;grid-template-columns:92px 1fr;gap:14px}
 .col-card > a img{width:92px;border-radius:4px;box-shadow:0 3px 10px rgba(0,0,0,.18)}
@@ -28,9 +28,9 @@ nav_order: 2
 .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 9px}
 .thumbs figure{margin:0}
 .thumbs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid rgba(127,127,127,.25);background:#fff}
-.thumbs figcaption{font-size:.6rem;opacity:.6;line-height:1.25;margin-top:2px}
+.thumbs figcaption{font-size:.6rem;opacity:.75;line-height:1.25;margin-top:2px}
 .col-card .lk{display:flex;flex-wrap:wrap;gap:6px}
-.col-card .lk a{font-family:var(--mono,ui-monospace,monospace);font-size:.64rem;letter-spacing:.04em;border:1px solid #DC2A17;color:#DC2A17;border-radius:999px;padding:2px 9px;text-decoration:none}
+.col-card .lk a{font-family:var(--mono,ui-monospace,monospace);font-size:.64rem;letter-spacing:.04em;border:1px solid #DC2A17;color:var(--red,#DC2A17);border-radius:999px;padding:2px 9px;text-decoration:none}
 .col-card .lk a:hover{background:#DC2A17;color:#fff}
 .side{display:grid;gap:12px;align-content:start}
 .box{border:1px solid rgba(127,127,127,.25);border-radius:11px;padding:11px 14px}
@@ -41,11 +41,11 @@ nav_order: 2
 .ep span{font-size:.76rem;opacity:.8;line-height:1.45}
 .box ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .box li{display:grid;grid-template-columns:46px 1fr;gap:8px;font-size:.78rem;line-height:1.4}
-.box li em{font-style:normal;font-family:var(--mono,ui-monospace,monospace);font-size:.64rem;opacity:.65;padding-top:2px}
+.box li em{font-style:normal;font-family:var(--mono,ui-monospace,monospace);font-size:.64rem;opacity:.75;padding-top:2px}
 .post article h2.sec{font-size:1.05rem;font-weight:700;margin:0 0 .4rem;padding-top:.9rem;border-top:1px solid rgba(127,127,127,.18)}
 .th{display:flex;align-items:baseline;gap:8px;margin:.8rem 0 .1rem}
 .th b{font-size:.92rem}
-.th span{font-size:.74rem;opacity:.65}
+.th span{font-size:.74rem;opacity:.75}
 .publications h2.bibliography{display:none}
 .publications ol.bibliography{margin-bottom:0}
 .publications ol.bibliography li{padding:.35rem 0;border-top:1px solid rgba(127,127,127,.12)}
@@ -74,7 +74,7 @@ html[data-theme="dark"] .publications .abbr .badge{background:#3a3a8c!important}
   <div class="col-card">
     <a href="{{ '/colossus/' | relative_url }}"><img src="{{ '/assets/img/colossus/capa.svg' | relative_url }}" alt="Capa do livro Colossus"></a>
     <div>
-      <b class="t">Colossus <span style="font-weight:400;opacity:.6;font-size:.8rem">· livro aberto · CC BY-SA 4.0</span></b>
+      <b class="t">Colossus <span style="font-weight:400;opacity:.75;font-size:.8rem">· livro aberto · CC BY-SA 4.0</span></b>
       <p>Memorial pedagógico sobre pensamento computacional na Educação Básica, alinhado à BNCC Computação: 36 capítulos com atividades desplugadas e plugadas, do 1º ano ao Ensino Médio. Nasceu do grupo de estudos do CENEP-RN.</p>
       <div class="thumbs">
         <figure><img src="{{ '/assets/img/colossus/cap-ai-04.png' | relative_url }}" alt="Rotina da sala como algoritmo" loading="lazy"><figcaption>Algoritmos · anos iniciais</figcaption></figure>

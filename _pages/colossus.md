@@ -7,11 +7,13 @@ nav: false
 nav_order: 4
 ---
 
+{% include accent-dark.liquid %}
+
 <style>
 .col-hero{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;margin:.3rem 0 1rem}
 .col-hero img{width:100%;border:1px solid rgba(127,127,127,.25);border-radius:8px}
 .col-dl{display:flex;flex-wrap:wrap;gap:8px;margin:.4rem 0}
-.col-dl a{font-family:var(--mono,ui-monospace,monospace);font-size:.72rem;letter-spacing:.03em;border:1px solid #DC2A17;color:#DC2A17;border-radius:999px;padding:6px 13px;text-decoration:none}
+.col-dl a{font-family:var(--mono,ui-monospace,monospace);font-size:.72rem;letter-spacing:.03em;border:1px solid #DC2A17;color:var(--red,#DC2A17);border-radius:999px;padding:6px 13px;text-decoration:none}
 .col-dl a:hover{background:#DC2A17;color:#fff}
 .col-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:1rem 0}
 .col-figs figure{margin:0}

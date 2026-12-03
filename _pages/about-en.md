@@ -29,25 +29,25 @@ latest_posts:
 
 <style>
 .kicker{font-size:1.28rem;font-weight:700;line-height:1.3;margin:.1rem 0 .55rem;letter-spacing:-.01em}
-.kicker em{font-style:normal;color:#DC2A17}
+.kicker em{font-style:normal;color:var(--red,#DC2A17)}
 .lead{font-size:.98rem;line-height:1.65;margin:0 0 .65rem}
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:9px 16px;margin:0 0 1rem}
 .svc div{display:grid;grid-template-columns:30px 1fr;gap:9px;align-items:start}
-.svc i{font-size:1.05rem;color:#DC2A17;text-align:center;padding-top:3px}
+.svc i{font-size:1.05rem;color:var(--red,#DC2A17);text-align:center;padding-top:3px}
 .svc p,.ph li p{margin:0}
 .svc b{display:block;font-size:.86rem;line-height:1.25}
 .svc span{display:block;font-size:.76rem;opacity:.75;line-height:1.4;margin-top:1px}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 .4rem}
 .btn-p,.btn-s{display:inline-block;font-family:var(--mono,ui-monospace,monospace);font-size:.74rem;letter-spacing:.03em;padding:8px 15px;border-radius:999px;text-decoration:none!important}
 .btn-p{background:#DC2A17;color:#fff!important}
-.btn-s{border:1.5px solid #DC2A17;color:#DC2A17!important}
+.btn-s{border:1.5px solid #DC2A17;color:var(--red,#DC2A17)!important}
 .btn-p:hover,.btn-s:hover{opacity:.85}
-.fmt{font-size:.74rem;opacity:.65;margin:0}
+.fmt{font-size:.74rem;opacity:.75;margin:0}
 .post article h2.sec{font-size:1.1rem;font-weight:700;margin:1.4rem 0 .7rem;padding-top:.9rem;border-top:1px solid rgba(127,127,127,.18);clear:both}
 /* instituições agrupadas */
 .ogrid{display:grid;grid-template-columns:repeat(12,1fr);gap:10px}
 .og{grid-column:span var(--span);border:1px solid rgba(127,127,127,.22);border-radius:11px;padding:8px 9px 9px}
-.og p{font-family:var(--mono,ui-monospace,monospace);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 6px}
+.og p{font-family:var(--mono,ui-monospace,monospace);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin:0 0 6px}
 .og .tiles{display:flex;gap:7px}
 .og a{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:78px;background:#fff;border:1px solid rgba(127,127,127,.2);border-radius:9px;padding:6px 8px;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
 .og a.w{flex-grow:2}
@@ -63,7 +63,7 @@ latest_posts:
 .ec .hd{display:flex;align-items:center;gap:10px}
 .ec .ic{flex:none;width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--c);color:#fff;font-size:1rem}
 .ec h3{font-size:.98rem;font-weight:700;margin:0;line-height:1.2}
-.ec h3 small{display:block;font-family:var(--mono,ui-monospace,monospace);font-weight:400;font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;opacity:.6;margin-top:2px}
+.ec h3 small{display:block;font-family:var(--mono,ui-monospace,monospace);font-weight:400;font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;opacity:.75;margin-top:2px}
 .ec ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 .ec li{display:flex;justify-content:space-between;gap:8px;font-size:.76rem;line-height:1.3;padding:4px 8px;border-radius:6px;background:rgba(127,127,127,.08)}
 .ec li em{font-style:normal;font-family:var(--mono,ui-monospace,monospace);font-size:.64rem;opacity:.7;white-space:nowrap}
@@ -83,7 +83,7 @@ latest_posts:
 .ph h3{font-size:.95rem;font-weight:700;margin:1px 0 7px}
 .ph ul{list-style:none;margin:0;padding:0}
 .ph li{display:grid;grid-template-columns:74px 1fr;gap:8px;font-size:.78rem;line-height:1.35;padding:4px 0;border-top:1px solid rgba(127,127,127,.12)}
-.ph li em{font-style:normal;font-family:var(--mono,ui-monospace,monospace);font-size:.66rem;opacity:.65;padding-top:1px}
+.ph li em{font-style:normal;font-family:var(--mono,ui-monospace,monospace);font-size:.66rem;opacity:.75;padding-top:1px}
 .ph li b{font-weight:600}
 .ph li span{opacity:.75}
 .ph li a{color:inherit;text-decoration:underline;text-decoration-color:var(--c);text-underline-offset:2px}
@@ -91,7 +91,7 @@ latest_posts:
 .ct-wrap{margin:1rem 0 .6rem;border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:0 14px}
 .ct-wrap summary{cursor:pointer;font-weight:600;font-size:.9rem;padding:10px 0;list-style:none}
 .ct-wrap summary::-webkit-details-marker{display:none}
-.ct-wrap summary::after{content:" +";color:#DC2A17;font-family:var(--mono,ui-monospace,monospace)}
+.ct-wrap summary::after{content:" +";color:var(--red,#DC2A17);font-family:var(--mono,ui-monospace,monospace)}
 .ct-wrap[open] summary::after{content:" −"}
 .ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px 20px;padding:0 0 12px}
 .cx b{font-size:.82rem}
@@ -135,17 +135,17 @@ latest_posts:
 
 <div class="edu">
   <div class="ec" style="--c:#5A5A72">
-    <div class="hd"><span class="ic"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span><h3>Philosophy<small>evidence and ethics</small></h3></div>
+    <div class="hd"><span class="ic"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span><h3>Philosophy<span class="sr-only"> — </span><small>evidence and ethics</small></h3></div>
     <ul><li>Teaching degree (Licenciatura) · UFRN <em>2005–2008</em></li></ul>
     <p class="gv"><b>In consulting:</b> evidence standards, explainability and usage limits that become safeguards in AI projects.</p>
   </div>
   <div class="ec" style="--c:#DC2A17">
-    <div class="hd"><span class="ic"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span><h3>Public Policy<small>design and evaluation</small></h3></div>
+    <div class="hd"><span class="ic"><i class="fa-solid fa-landmark" aria-hidden="true"></i></span><h3>Public Policy<span class="sr-only"> — </span><small>design and evaluation</small></h3></div>
     <ul><li>Bachelor's in Public Policy Management · UFRN <em>2012–2018</em></li></ul>
     <p class="gv"><b>In consulting:</b> theory of change, indicators, institutional arrangements and program evaluation.</p>
   </div>
   <div class="ec" style="--c:#1b1b4d">
-    <div class="hd"><span class="ic"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span><h3>Technology, Data and AI<small>engineering and modeling</small></h3></div>
+    <div class="hd"><span class="ic"><i class="fa-solid fa-microchip" aria-hidden="true"></i></span><h3>Technology, Data and AI<span class="sr-only"> — </span><small>engineering and modeling</small></h3></div>
     <ul>
       <li>Master's · PPGITE/UFRN <em>2025</em></li>
       <li>AI Residency · Eldorado/PUC-Campinas <em>ongoing</em></li>
