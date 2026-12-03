@@ -17,6 +17,7 @@ orgs: [imd, ufrn]
 
 <p class="case-meta" style="--c:#5A5A72"><b>Base de origem</b> (alimenta Educação e Inovação) · 2012–2021 · Coordenador de Tutoria e de Professores Mediadores — IMD/UFRN; Coordenador de Projetos no GAMEDU (2014–2017)</p>
 
+{% include case-src.liquid %}
 {% include case-en.liquid %}
 
 **Contexto.** Tecnologia educacional, jogos digitais, pensamento computacional e formação docente em cursos técnicos e na educação básica. Foi aqui que se formou o **método** que hoje aplico com dados e IA.

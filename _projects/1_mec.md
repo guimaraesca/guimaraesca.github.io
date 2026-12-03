@@ -11,10 +11,13 @@ description_en: "Governance and technical transition of a national school-manage
 scale_en: "~20.7M enrolments · ~32.7K schools"
 scale: "~20,7 mi matrículas · ~32,7 mil escolas"
 orgs: [mec, unesco]
+source_url: https://www.gov.br/mec/pt-br/mec-gestao-presente
+source_label: "MEC Gestão Presente · gov.br/mec"
 ---
 
 <p class="case-meta" style="--c:#DC2A17"><b>Transformação Digital</b> · Governos · 2025–2026 · Consultor de Governança e Product Owner — MEC/SEB via UNESCO (Projeto 914BRZ1159)</p>
 
+{% include case-src.liquid %}
 {% include case-en.liquid %}
 
 > Por confidencialidade contratual, o case mostra arquitetura e método em alto nível, sem dados sensíveis nem artefatos internos.

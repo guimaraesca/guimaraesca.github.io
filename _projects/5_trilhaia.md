@@ -15,6 +15,7 @@ orgs: [hachura, imagimaker]
 
 <p class="case-meta" style="--c:#0E7C86"><b>Inovação</b> · Setor privado (editorial) · 2025 · Editor Geral — Hachura Estúdio, coleção Educação Digital da editora ImagiMaker (PNLD 2027)</p>
 
+{% include case-src.liquid %}
 {% include case-en.liquid %}
 
 > Artefatos e dados de produção estão sob confidencialidade editorial; o case mostra o método.

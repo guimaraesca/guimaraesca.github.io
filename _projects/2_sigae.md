@@ -15,6 +15,7 @@ orgs: [unibanco]
 
 <p class="case-meta" style="--c:#DC2A17"><b>Transformação Digital</b> (com componente de Inovação) · Terceiro setor, em parceria com governos estaduais · 2023–2025 · Analista de Dados Sênior e Product Owner</p>
 
+{% include case-src.liquid %}
 {% include case-en.liquid %}
 
 > Visão de alto nível, respeitando o sigilo do produto e das redes parceiras.

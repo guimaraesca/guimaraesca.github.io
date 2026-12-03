@@ -22,7 +22,7 @@
           <span class="syms">{%- if e.orgs -%}{%- for k in e.orgs -%}{%- assign org = site.data.orgs[k] -%}<span class="sym"><img src="{{ org.logo | relative_url }}" alt="{{ org.name }}" loading="lazy"></span>{%- endfor -%}{%- else -%}<span class="sym"><i class="{{ e.icon }}" aria-hidden="true"></i></span>{%- endif -%}</span>
           <span class="etx"><span class="en">{% if en and e.name_en %}{{ e.name_en }}{% else %}{{ e.name }}{% endif %}<em>{{ e.period }}</em></span><span class="er">{% if en and e.role_en %}{{ e.role_en }}{% else %}{{ e.role }}{% endif %}{% if e.audience %} · <b>{% if en %}{% include aud-en.liquid a=e.audience %}{% else %}{{ e.audience }}{% endif %}</b>{% endif %}</span></span>
         </summary>
-        <div class="ed"><p>{% if en and e.details_en %}{{ e.details_en }}{% else %}{{ e.details }}{% endif %}</p><a class="cvl" href="{{ '/cv/' | relative_url }}">{% if en %}see CV (Portuguese) →{% else %}ver no CV →{% endif %}</a></div>
+        <div class="ed"><p>{% if en and e.details_en %}{{ e.details_en }}{% else %}{{ e.details }}{% endif %}</p>{% if e.source_url %}<a class="cvl src" href="{{ e.source_url }}" rel="noopener">{% if en %}public source: {{ e.source_label_en | default: e.source_label }}{% else %}fonte pública: {{ e.source_label }}{% endif %} ↗</a> {% endif %}<a class="cvl" href="{{ '/cv/' | relative_url }}">{% if en %}see CV (Portuguese) →{% else %}ver no CV →{% endif %}</a></div>
       </details></li>
     {%- endfor -%}
     </ul>

@@ -11,10 +11,13 @@ description_en: "Human capital, territorial analysis of 246 municipalities and q
 scale_en: "246 municipalities · 10 regions · 3 scenarios to 2050"
 scale: "246 municípios · 10 regiões · 3 cenários até 2050"
 orgs: [sapien]
+source_url: https://tribunadoplanalto.com.br/instituto-de-goias-inicia-debates-para-definir-estrategias-de-desenvolvimento-do-estado-ate-2050/
+source_label: "Goiás 2050 – Caminhos para o Futuro · Tribuna do Planalto (22/07/2026)"
 ---
 
 <p class="case-meta" style="--c:#0E7C86"><b>Inovação</b> · Terceiro setor, a serviço do planejamento público · 2025–2026 · Frente de Capital Humano e painéis analíticos — projeto Goiás 2050</p>
 
+{% include case-src.liquid %}
 {% include case-en.liquid %}
 
 **Contexto.** Planejamento estratégico de longo prazo para orientar políticas públicas e o desenvolvimento econômico, social e territorial de Goiás até 2050.
