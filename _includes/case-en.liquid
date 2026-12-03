@@ -1,0 +1,18 @@
+{%- comment -%}
+  English summary at the top of each (Portuguese) case page, built only from
+  description_en / scale_en already in the case front matter.
+{%- endcomment -%}
+{%- if page.description_en -%}
+{%- if page.theme == "t4" -%}{%- assign en_back = '/en/' | relative_url | append: '#trajetoria' -%}{%- else -%}{%- assign en_back = '/en/consulting/' | relative_url | append: '#c-' | append: page.slug -%}{%- endif -%}
+<style>
+.case-en{display:flex;gap:10px;align-items:flex-start;border:1px solid rgba(127,127,127,.25);border-left:3px solid var(--c,#DC2A17);border-radius:0 10px 10px 0;padding:9px 13px;margin:-.4rem 0 1.2rem;font-size:.8rem;line-height:1.5}
+.case-en .ce-l{flex:none;font-family:var(--mono,ui-monospace,monospace);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;opacity:.75;padding-top:2px}
+.case-en p{margin:0}
+.case-en .ce-s{display:block;font-family:var(--mono,ui-monospace,monospace);font-size:.7rem;opacity:.8;margin-top:3px}
+.case-en a{font-family:var(--mono,ui-monospace,monospace);font-size:.7rem;white-space:nowrap}
+</style>
+<aside class="case-en" lang="en" aria-label="Summary in English">
+  <span class="ce-l">In English</span>
+  <p>{{ page.description_en }}{% if page.scale_en %}<span class="ce-s">Scale: {{ page.scale_en }}</span>{% endif %} The full case below is in Portuguese. <a href="{{ en_back }}">English site →</a></p>
+</aside>
+{%- endif -%}

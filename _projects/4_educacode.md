@@ -17,6 +17,8 @@ orgs: [oei, recife]
 
 <p class="case-meta" style="--c:#1b1b4d"><b>Educação</b> (com componente de Inovação) · Governos · 2024–2025 · Consultor — Fase I do Projeto OEI BRA/22/003, para a OEI e a Prefeitura do Recife</p>
 
+{% include case-en.liquid %}
+
 **Contexto.** A política municipal de educação digital do Recife reúne clubes de programação, cultura digital, pensamento computacional, robótica e STEAM.
 
 **Problema.** Fazer as diretrizes **chegarem à escola** como currículo, formação docente, recursos e avaliação — de forma acompanhável por dados.

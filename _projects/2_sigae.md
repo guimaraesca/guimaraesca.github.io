@@ -15,6 +15,8 @@ orgs: [unibanco]
 
 <p class="case-meta" style="--c:#DC2A17"><b>Transformação Digital</b> (com componente de Inovação) · Terceiro setor, em parceria com governos estaduais · 2023–2025 · Analista de Dados Sênior e Product Owner</p>
 
+{% include case-en.liquid %}
+
 > Visão de alto nível, respeitando o sigilo do produto e das redes parceiras.
 
 **Contexto.** O **SIGAE** apoia a gestão educacional em seis redes estaduais (CE, ES, GO, MG, PI, RS). Ele combina produto digital, dados, indicadores, acompanhamento pedagógico e rotinas de gestão.

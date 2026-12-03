@@ -15,6 +15,8 @@ orgs: [sapien]
 
 <p class="case-meta" style="--c:#0E7C86"><b>Inovação</b> · Terceiro setor, a serviço do planejamento público · 2025–2026 · Frente de Capital Humano e painéis analíticos — projeto Goiás 2050</p>
 
+{% include case-en.liquid %}
+
 **Contexto.** Planejamento estratégico de longo prazo para orientar políticas públicas e o desenvolvimento econômico, social e territorial de Goiás até 2050.
 
 **Problema.** Converter grandes volumes de dados socioeconômicos e territoriais em **leituras acionáveis** sobre capital humano e em cenários que se sustentem metodologicamente.

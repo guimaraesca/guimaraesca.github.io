@@ -15,6 +15,8 @@ orgs: [mec, unesco]
 
 <p class="case-meta" style="--c:#DC2A17"><b>Transformação Digital</b> · Governos · 2025–2026 · Consultor de Governança e Product Owner — MEC/SEB via UNESCO (Projeto 914BRZ1159)</p>
 
+{% include case-en.liquid %}
+
 > Por confidencialidade contratual, o case mostra arquitetura e método em alto nível, sem dados sensíveis nem artefatos internos.
 
 **Contexto.** O programa Gestão Presente fortalece a gestão escolar e o uso padronizado de dados na educação básica. Ele articula o **SGP**, o **GPE**, o **CMDEB** e a gestão de demanda por vagas em creche, com horizonte na **Infraestrutura Nacional de Dados Educacionais (INDE)**.
