@@ -5,7 +5,8 @@ permalink: /en/
 nav: false
 lang: en
 alt: /
-description: Data Science, data governance and AI for public education — technical consultant.
+seo_title: Carlos Artur Guimarães — Data Science, data governance and AI for public education
+description: Carlos Artur Guimarães — technical consultant in education data governance (EMIS) and applied generative AI, for multilateral organizations, governments, nonprofits and private institutions, with a verifiable track record on projects with Brazil's Ministry of Education (MEC), UNESCO, the World Bank, IDB and OEI.
 subtitle: <strong>Data Science and AI for public education</strong>, with governance from the data's origin
 
 profile:

@@ -2,6 +2,7 @@
 layout: page
 title: consultoria
 permalink: /consultoria/
+alt: /en/consulting/
 description: "Três frentes, três públicos: problemas recorrentes, respostas testadas e os projetos que as comprovam."
 nav: true
 nav_order: 1

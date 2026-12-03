@@ -2,6 +2,8 @@
 layout: about
 title: sobre
 permalink: /
+alt: /en/
+seo_title: Carlos Artur Guimarães — Ciência de Dados, governança e IA para a educação pública
 subtitle: <strong>Ciência de Dados e IA para a educação pública</strong>, com governança desde a origem do dado
 
 profile:

@@ -1,6 +1,7 @@
 ---
 layout: page
 permalink: /publications/
+alt: /en/output/
 title: produção
 description: Pesquisa, ensino e extensão — artigos, o livro aberto Colossus e a base docente.
 nav: true

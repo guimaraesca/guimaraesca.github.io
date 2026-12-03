@@ -1,0 +1,38 @@
+{% comment %}
+  ProfessionalService JSON-LD for the home pages (/ and /en/).
+  Only text that already appears on the site; no prices, ratings or reviews.
+{% endcomment %}
+{% if page.lang == 'en' %}
+  {% assign sv_name = 'Carlos Artur Guimarães — Data Science, data governance and AI for public education' %}
+  {% assign sv_desc = page.description %}
+  {% assign sv_types = 'Digital transformation: systems, data and governance|Education: policy, curriculum and teacher training|Innovation: AI, modeling and scenarios' | split: '|' %}
+  {% assign sv_lang = 'en' %}
+{% else %}
+  {% assign sv_name = 'Carlos Artur Guimarães — Ciência de Dados, governança e IA para a educação pública' %}
+  {% assign sv_desc = site.description | strip %}
+  {% assign sv_types = 'Transformação Digital: sistemas, dados e governança|Educação: política, currículo e formação|Inovação: IA, modelagem e cenários' | split: '|' %}
+  {% assign sv_lang = 'pt-BR' %}
+{% endif %}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": {{ sv_name | jsonify }},
+    "description": {{ sv_desc | jsonify }},
+    "url": {{ page.url | absolute_url | jsonify }},
+    "image": {{ '/assets/img/prof_pic.png' | absolute_url | jsonify }},
+    "inLanguage": {{ sv_lang | jsonify }},
+    "areaServed": {"@type": "Country", "name": "Brasil"},
+    "serviceType": {{ sv_types | jsonify }},
+    "provider": {
+      "@type": "Person",
+      "name": "Carlos Artur Guimarães",
+      "url": {{ '/' | absolute_url | jsonify }},
+      "sameAs": [
+        "https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}",
+        "https://orcid.org/{{ site.data.socials.orcid_id }}",
+        "https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}"
+      ]
+    }
+  }
+</script>
