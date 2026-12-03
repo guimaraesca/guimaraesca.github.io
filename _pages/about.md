@@ -209,4 +209,4 @@ latest_posts:
 </div>
 </details>
 
-<p class="foot"><strong>Disponível para consultorias, assessorias técnicas e bancas.</strong> <a href="mailto:carlosarturguimaraes@protonmail.com">carlosarturguimaraes@protonmail.com</a> · <a href="{{ '/en/' | relative_url }}">🌐 English</a></p>
+<p class="foot"><strong>Disponível para consultorias, assessorias técnicas e bancas.</strong> <a href="mailto:carlosarturguimaraes@protonmail.com">carlosarturguimaraes@protonmail.com</a> · <a href="https://www.linkedin.com/in/carlosarturguimaraes" rel="noopener">LinkedIn</a> · <a href="{{ '/en/' | relative_url }}">🌐 English</a></p>

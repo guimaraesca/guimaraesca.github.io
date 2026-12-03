@@ -212,4 +212,4 @@ latest_posts:
 </div>
 </details>
 
-<p class="foot"><strong>Available for consulting, technical advisory and review panels.</strong> <a href="mailto:carlosarturguimaraes@protonmail.com">carlosarturguimaraes@protonmail.com</a> · <a href="{{ '/' | relative_url }}">🌐 Português</a></p>
+<p class="foot"><strong>Available for consulting, technical advisory and review panels.</strong> <a href="mailto:carlosarturguimaraes@protonmail.com">carlosarturguimaraes@protonmail.com</a> · <a href="https://www.linkedin.com/in/carlosarturguimaraes" rel="noopener">LinkedIn</a> · <a href="{{ '/' | relative_url }}">🌐 Português</a></p>

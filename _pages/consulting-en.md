@@ -172,6 +172,7 @@ html[data-theme="dark"] .ftab[aria-selected="true"] b,html[data-theme="dark"] .f
   </div>
   <div class="talk-b">
     <a class="tb-p" href="mailto:carlosarturguimaraes@protonmail.com">carlosarturguimaraes@protonmail.com</a>
+    <a class="tb-s" href="https://www.linkedin.com/in/carlosarturguimaraes" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
     <a class="tb-s" href="{{ '/cv/' | relative_url }}">CV (Portuguese)</a>
   </div>
 </section>
