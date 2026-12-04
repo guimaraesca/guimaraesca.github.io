@@ -1,4 +1,4 @@
-{% comment %} Local copy of al_folio_core 1.0.15 _includes/metadata.liquid, with: seo_title, hreflang (page.alt), og:locale by page.lang, ProfessionalService JSON-LD on the home pages. {% endcomment %}
+{% comment %} Local copy of al_folio_core 1.0.15 _includes/metadata.liquid, with: seo_title, JSON-safe description/headline, hreflang (page.alt), og:locale by page.lang, ProfessionalService JSON-LD on the home pages. {% endcomment %}
 {% if site.enable_google_verification or site.enable_bing_verification %}
   <!-- Website verification -->
   {% if site.enable_google_verification %}
@@ -256,8 +256,8 @@
         },
         "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
         "@type": "{% if is_blog_post %}BlogPosting{% else %}WebSite{% endif %}",
-        "description": "{% if page.description %}{{ page.description }}{% else if site.description %}{{ site.description }}{% endif %}",
-        "headline": "{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}",
+        "description": {{ page.description | default: site.description | strip | jsonify }},
+        "headline": {% if page.seo_title %}{{ page.seo_title | jsonify }}{% elsif page.title %}{{ page.title | jsonify }}{% else %}{{ site.title | jsonify }}{% endif %},
         {% if sameaslinks != blank %}
         "sameAs": {{ sameaslinks | jsonify }},
         {% endif %}
