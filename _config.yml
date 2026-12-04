@@ -9,14 +9,14 @@ last_name: Guimarães
 contact_note: >
   Melhor contato por e-mail para consultorias, bancas e projetos.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Carlos Artur Guimarães — especialista técnico em governança de dados educacionais (EMIS) e IA generativa aplicada. Consultoria para organismos multilaterais, terceiro setor e instituições privadas, com histórico verificável em projetos do MEC, UNESCO, Banco Mundial, BID e OEI.
+  Carlos Artur Guimarães — consultor de inovação, governança e transformação digital para a educação pública (inovação curricular, governança de dados, monitoramento e avaliação, produtos públicos digitais, dados e IA), para organismos multilaterais, governos, terceiro setor e instituições privadas, com histórico verificável em projetos do MEC, UNESCO, Banco Mundial, BID e OEI.
 contact_note_en: >
   Email is the best way to reach me about consulting, review panels and projects.
 footer_text_en: >
-  Data governance · Public education · Applied AI.
+  Innovation · Governance · Digital Transformation · Public education.
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> + <a href="https://github.com/alshedivat/al-folio">al-folio</a>, on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 footer_text: >
-  Governança de dados · Educação pública · IA aplicada.
+  Inovação · Governança · Transformação Digital · Educação pública.
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> + <a href="https://github.com/alshedivat/al-folio">al-folio</a>, no <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: governança de dados, EMIS, interoperabilidade, DAMA-DMBOK, ISO/IEC 38500, COBIT, LGPD, e-PING, arquitetura de dados, IA generativa, LLM, RAG, pipeline, Product Owner, learning analytics, BigQuery, educação pública
 lang: pt-BR # idioma do site
