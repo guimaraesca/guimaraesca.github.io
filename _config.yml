@@ -20,6 +20,7 @@ footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> + <a href="https://github.com/alshedivat/al-folio">al-folio</a>, no <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: governança de dados, EMIS, interoperabilidade, DAMA-DMBOK, ISO/IEC 38500, COBIT, LGPD, e-PING, arquitetura de dados, IA generativa, LLM, RAG, pipeline, Product Owner, learning analytics, BigQuery, educação pública
 lang: pt-BR # idioma do site
+single_page: true # site de página única: o menu mostra só idioma, busca e tema (as demais páginas seguem acessíveis por URL)
 icon: 🟥 # favicon (emoji)
 apple_touch_icon: apple-touch-icon.png # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 

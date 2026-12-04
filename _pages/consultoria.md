@@ -4,7 +4,7 @@ title: consultoria
 permalink: /consultoria/
 alt: /en/consulting/
 description: "Três frentes, três públicos: problemas recorrentes, respostas testadas e os projetos que as comprovam."
-nav: true
+nav: false
 nav_order: 1
 ---
 

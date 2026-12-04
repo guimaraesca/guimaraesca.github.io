@@ -45,6 +45,7 @@
             {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
           {% endfor %}
 
+          {% unless site.single_page %}
           {% if page.lang == 'en' %}
           <!-- Menu em inglês -->
           <li class="nav-item {% if page.url == '/en/' %}active{% endif %}"><a class="nav-link" href="{{ '/en/' | relative_url }}">about</a></li>
@@ -127,6 +128,7 @@
           <li class="nav-item">
             <a class="nav-link nav-cv{% if page.url == '/cv/' %} is-active{% endif %}" href="{{ '/cv/' | relative_url }}">CV</a>
           </li>
+          {% endunless %}
           <!-- Seletor de idioma -->
           {%- if page.lang == 'en' -%}
             {%- assign lang_href = page.alt | default: '/' -%}{%- assign lang_lbl = 'PT' -%}{%- assign lang_t = 'Versão em português' -%}
