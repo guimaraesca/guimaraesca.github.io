@@ -5,19 +5,14 @@ permalink: /en/
 nav: false
 lang: en
 alt: /
-seo_title: Carlos Artur Guimarães — Data Science, data governance and AI for public education
+seo_title: Carlos Artur Guimarães — Innovation, governance and technology for public education
 description: Carlos Artur Guimarães — technical consultant in education data governance (EMIS) and applied generative AI, for multilateral organizations, governments, nonprofits and private institutions, with a verifiable track record on projects with Brazil's Ministry of Education (MEC), UNESCO, the World Bank, IDB and OEI.
-subtitle: <strong>Data Science and AI for public education</strong>, with governance from the data's origin
+subtitle: <strong>Innovation, Governance and Technology</strong>
 
 profile:
   align: right
   image: prof_pic.png
   image_circular: false
-  more_info: >
-    <p class="mi-lead">I help education secretariats, Brazil's Ministry of Education, multilateral organizations and foundations innovate with technology and data, from the curriculum to the classroom and from the data's origin to the monitoring dashboard.</p>
-    <p class="mi-sub">I design, implement and follow up solutions that turn education data into auditable decisions and into evidence that policy has reached the school.</p>
-    <p class="mi-tags"><span>Educational innovation</span><span>Educational technologies</span><span>Applied AI</span><span>Monitoring, evaluation and learning (MEL)</span><span>Data governance (EMIS)</span></p>
-    <p class="mi-cta"><a href="mailto:carlosarturguimaraes@protonmail.com?subject=Project%20conversation"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Talk about a project</a></p>
 
 selected_papers: false
 social: true
@@ -60,29 +55,26 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 .og img{height:calc(72px / var(--sq,1));width:auto;max-width:100%;max-height:100%;min-height:0;object-fit:contain}
 .og .tl.t img{max-height:calc(100% - 15px)}
 .og .tl .tg{font-family:var(--mono,ui-monospace,monospace);font-size:.6rem;font-weight:700;letter-spacing:.06em;color:#1b1b4d;line-height:1}
-/* competências */
 .ct-wrap{margin:1rem 0 .6rem;border:1px solid rgba(127,127,127,.22);border-radius:10px;padding:0 14px}
 .ct-wrap summary{cursor:pointer;font-weight:600;font-size:.9rem;padding:10px 0;list-style:none}
 .ct-wrap summary::-webkit-details-marker{display:none}
 .ct-wrap summary::after{content:" +";color:var(--red,#DC2A17);font-family:var(--mono,ui-monospace,monospace)}
 .ct-wrap[open] summary::after{content:" −"}
-.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px 20px;padding:0 0 12px}
-.cx b{font-size:.82rem}
-.cx span{display:block;font-size:.75rem;opacity:.72;line-height:1.45;margin-top:2px}
 .foot{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9rem;margin:1rem 0 0}
 @media(max-width:991px){.og{grid-column:span 12}.og .tiles{flex-wrap:wrap}.og .tl{flex:1 0 84px}.og .tl.w{flex:2 0 172px}}
 @media(max-width:520px){.og .tiles{gap:5px}.og .tl{flex:1 0 70px;height:60px;padding:4px 5px}.og .tl.w{flex:2 0 145px}.og img{height:calc(56px / var(--sq,1))}}
 @media(prefers-reduced-motion:reduce){.btns a{transition:none}}
-/* bloco sob a foto (captação) */
-.post .profile .more-info{font-family:inherit;text-align:left;margin-top:.75rem}
-.post .profile .more-info p{display:block;margin:0 0 .55rem;font-family:inherit}
-.post .profile .more-info .mi-lead{font-size:.9rem;line-height:1.5;font-weight:600}
-.post .profile .more-info .mi-sub{font-size:.82rem;line-height:1.5;opacity:.85}
-.post .profile .more-info .mi-tags{display:flex;flex-wrap:wrap;gap:4px}
-.mi-tags span{font-family:var(--mono,ui-monospace,monospace);font-size:.62rem;letter-spacing:.03em;line-height:1.5;padding:2px 7px;border:1px solid rgba(127,127,127,.35);border-radius:999px}
-.mi-cta a{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:600;padding:7px 14px;border-radius:999px;background:#DC2A17;color:#fff!important;text-decoration:none!important;transition:background .15s ease}
-.mi-cta a:hover{background:#b8200f}
 .fr a{color:inherit;text-decoration:underline;text-decoration-color:rgba(127,127,127,.55);text-underline-offset:2px}
+/* competências: grade 3x3 por eixo */
+.ct{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:2px 0 14px}
+.ct .ax{margin:0;font-family:var(--mono,ui-monospace,monospace);font-size:.66rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:0 0 4px;border-bottom:2px solid var(--c)}
+.cx{display:flex;flex-direction:column;gap:3px;border:1px solid rgba(127,127,127,.22);border-top:3px solid var(--c);border-radius:8px;padding:9px 11px 10px}
+.cx b{font-size:.84rem;line-height:1.3}
+.cx em{font-style:normal;font-size:.77rem;line-height:1.4;opacity:.88}
+.cx span{font-size:.74rem;line-height:1.5;opacity:.8}
+@media(max-width:991px){.ct{grid-template-columns:1fr}.ct>*{order:var(--o)}.ct .ax{margin-top:6px}}
+/* eixo em cada frente */
+.fr .tag{display:inline-block;font-family:var(--mono,ui-monospace,monospace);font-size:.6rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:0 6px;margin-right:6px;border:1px solid var(--c);border-radius:999px;line-height:1.55;vertical-align:1px}
 /* etapas do método */
 .st{margin:.2rem 0 .8rem;padding-left:1.3rem;font-size:.92rem;line-height:1.6;max-width:62rem}
 .st li{margin-bottom:.25rem}
@@ -90,26 +82,28 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 .close{font-size:.96rem;line-height:1.65;margin:1.4rem 0 .2rem;padding-top:.9rem;border-top:1px solid rgba(127,127,127,.18);clear:both}
 </style>
 
-<p class="kicker">More than 15 years in educational technology and innovation: <em>from the classroom to school networks, education secretariats and Brazil's Ministry of Education.</em></p>
+<p class="kicker">More than 15 years in public education: <em>from the classroom to school networks, education secretariats and Brazil's Ministry of Education.</em></p>
 
-<p class="lead">I am Carlos Artur Guimarães, <strong>a consultant in innovation, technology and data for public education</strong>. I started as a teacher, coordinated distance learning, worked on curriculum reforms and today help design, implement and monitor policies with reliable data. I work between those who design policy, those who run the systems and those who are accountable for results, so that every decision can be audited and every change actually reaches the school. My work is organized in five areas:</p>
+<p class="lead">I am Carlos Artur Guimarães, a consultant in <strong>innovation, governance and technology for public education</strong>. I help education secretariats, Brazil's Ministry of Education, multilateral organizations and foundations take a policy from design to the school: innovating in what is taught and in how teachers are trained, governing the data behind decisions and adopting technologies the school network can actually run. I work between those who design policy, those who run the systems and those who are accountable for results, so that every decision can be audited and every change actually reaches the classroom.</p>
+
+<p class="lead">The three axes unfold into five areas of work:</p>
 
 <ol class="fr">
-  <li style="--c:#1b1b4d"><b>Educational and curriculum innovation:</b> curriculum and teacher training in computational thinking, Brazil's Computing standards (BNCC Computação), STEAM, digital games and the learning pathways of the New Secondary School. Examples: the Computing curriculum for Recife's municipal network (<a href="{% link _projects/4_educacode.md %}">EducaCode</a>, with OEI), the STEAM strand with the Ministry of Education and the World Bank, and PENSA-RN, a state teacher-training program in computational thinking.</li>
-  <li style="--c:#5A5A72"><b>Educational technologies:</b> virtual learning environments, distance learning and the digital transformation of school networks and public services, from coordinating tutors and mediators at <a href="{% link _projects/6_imd.md %}">IMD/UFRN</a> and IFRN to programs such as Escola Digital e Conectada (Brasscom) and Ceará Mais Digital (SEPLAG-CE/IDB).</li>
-  <li style="--c:#0E7C86"><b>AI applied to education:</b> auditable generative AI, with RAG, output validation and editorial governance, so that AI-produced content can be reviewed and traced. Example: <a href="{% link _projects/5_trilhaia.md %}">TRILHA-IA</a>, a generative-AI engine for textbooks in the Educação Digital collection (Hachura and ImagiMaker, PNLD 2027).</li>
-  <li style="--c:#1b1b4d"><b>Monitoring, evaluation and learning (MEL):</b> indicator frameworks, baselines, program monitoring and results evaluation, with Saeb, Ideb and the School Census as raw material. Examples: <a href="{% link _projects/2_sigae.md %}">SIGAE</a>, a data product supporting Jovem de Futuro (Instituto Unibanco), school-dropout reduction (OEI/SEDUC-RS) and <a href="{% link _projects/3_goias.md %}">Goiás 2050</a> (Instituto Sapien).</li>
-  <li style="--c:#DC2A17"><b>Data governance (EMIS):</b> maturity assessment, data model, roles and responsibilities (RACI), interoperability and data protection by design (LGPD). Examples: <a href="{% link _projects/1_mec.md %}">Gestão Presente / SGP 2.0</a> (Ministry of Education/UNESCO) and data integration for Pé-de-Meia and Busca Ativa Escolar.</li>
+  <li style="--c:#0E7C86"><span class="tag">Innovation</span><b>Curriculum innovation and teacher training:</b> computational thinking, Brazil's Computing standards (BNCC Computação), STEAM, digital games and the learning pathways of the New Secondary School, from the curriculum to the training of those who teach. Examples: the Computing curriculum for Recife's municipal network (<a href="{% link _projects/4_educacode.md %}">EducaCode</a>, with OEI), the STEAM strand with the Ministry of Education and the World Bank, and PENSA-RN, a state teacher-training program in computational thinking.</li>
+  <li style="--c:#DC2A17"><span class="tag">Governance</span><b>Data governance (EMIS):</b> maturity assessment, data model, roles and responsibilities (RACI), interoperability and data protection by design (LGPD). Examples: <a href="{% link _projects/1_mec.md %}">Gestão Presente / SGP 2.0</a> (Ministry of Education/UNESCO), including the technical transition up to its insourcing at Dataprev, and data integration for Pé-de-Meia and Busca Ativa Escolar.</li>
+  <li style="--c:#DC2A17"><span class="tag">Governance</span><b>Monitoring, evaluation and learning (MEL):</b> indicator frameworks, baselines, program monitoring and results evaluation, with Saeb, Ideb and the School Census as raw material. Examples: <a href="{% link _projects/2_sigae.md %}">SIGAE</a>, a data product supporting Jovem de Futuro (Instituto Unibanco), school-dropout reduction (OEI/SEDUC-RS) and the scenarios of <a href="{% link _projects/3_goias.md %}">Goiás 2050</a> (Instituto Sapien).</li>
+  <li style="--c:#1b1b4d"><span class="tag">Technology</span><b>Educational technologies:</b> virtual learning environments, distance learning and the digital transformation of school networks and public services. Examples: coordinating tutors and mediators at <a href="{% link _projects/6_imd.md %}">IMD/UFRN</a> and IFRN, Escola Digital e Conectada (Brasscom) and Ceará Mais Digital (SEPLAG-CE/IDB).</li>
+  <li style="--c:#1b1b4d"><span class="tag">Technology</span><b>AI applied to education:</b> auditable generative AI, with RAG, output validation and editorial governance, so that AI-produced content can be reviewed and traced. Example: <a href="{% link _projects/5_trilhaia.md %}">TRILHA-IA</a>, a generative-AI engine for textbooks in the Educação Digital collection (Hachura and ImagiMaker, PNLD 2027).</li>
 </ol>
 
 <h2 class="sec" id="como-trabalho">How I work</h2>
 
-<p class="sum">Every project goes through four linked stages, and the last one feeds back into the first:</p>
+<p class="sum">In every project, innovation, governance and technology move together through four linked stages, and the last one feeds back into the first:</p>
 
 <ol class="st">
   <li><strong>Diagnosis:</strong> the educational problem to solve, data sources and flows, and governance maturity (DAMA-DMBOK, ISO/IEC 38500).</li>
-  <li><strong>Architecture:</strong> data model, business rules, interoperability and roles and responsibilities (RACI), with data protection by design.</li>
-  <li><strong>Implementation:</strong> pipelines, systems and routines built with the network's teams, training the people who will run them.</li>
+  <li><strong>Architecture:</strong> curriculum and data design, business rules, interoperability and roles and responsibilities (RACI), with data protection by design.</li>
+  <li><strong>Implementation:</strong> curricula, pipelines, systems and routines built with the network's teams, training the people who will run them.</li>
   <li><strong>Monitoring, evaluation and learning:</strong> a comparable indicator catalog, dashboards for secretariats, regional offices and schools, and review cycles that feed what was learned back into policy design.</li>
 </ol>
 
@@ -121,29 +115,36 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 
 <h2 class="sec" id="trajetoria">Career</h2>
 
-<p class="sum">I started as a teacher in the Rio Grande do Norte state network, in technical and vocational education. From 2012 to 2021, I worked in distance learning. At the Instituto Metrópole Digital (IMD/UFRN), I coordinated tutors and mediating teachers in technical, undergraduate and graduate programs, produced learning materials for online technical courses and coordinated projects at GAMEDU, on digital games and education (2014–2017). At IFRN, I was a mediating teacher and tutoring coordinator (2018–2021). In that period I also worked at UNIFACEX, the Natal Health Department and Kroton · Pitágoras.</p>
+<p class="sum">I started as a teacher in the Rio Grande do Norte state network, in technical and vocational education. From 2012 to 2021, I worked in distance learning. At the Instituto Metrópole Digital (IMD/UFRN), I coordinated tutors and mediating teachers in technical, undergraduate and graduate programs, produced learning materials for online technical courses and coordinated digital games and education projects at GAMEDU (2014–2017). At IFRN, I was a mediating teacher and tutoring coordinator (2018–2021). In that period, I also worked at UNIFACEX, the Natal Health Department and Kroton · Pitágoras.</p>
 
-<p class="sum">From 2020 to 2025, I worked on data, product and education policy at SmartMetropolis (IMD), HUB-UnB/Ebserh, Brasscom, with the Ministry of Education and the World Bank, at Instituto Unibanco (SIGAE) and with OEI in Recife (EducaCode). Since 2025, I have worked as a consultant in data governance, MEL and AI, on projects with the Ministry of Education and UNESCO (Gestão Presente / SGP 2.0), Hachura and ImagiMaker (TRILHA-IA), Tomara, Instituto Sapien (Goiás 2050), SEPLAG-CE and the IDB (Ceará Mais Digital) and OEI and SEDUC-RS (reducing school dropout).</p>
+<p class="sum">From 2020 to 2025, I took that foundation into data, product and education policy at SmartMetropolis (IMD), HUB-UnB/Ebserh, Brasscom, with the Ministry of Education and the World Bank, at Instituto Unibanco (SIGAE) and with OEI in Recife (EducaCode). Since 2025, I have worked as a consultant across the three axes, on projects with the Ministry of Education and UNESCO (Gestão Presente / SGP 2.0), Hachura and ImagiMaker (TRILHA-IA), Tomara, Instituto Sapien (Goiás 2050), SEPLAG-CE and the IDB (Ceará Mais Digital) and OEI and SEDUC-RS (reducing school dropout).</p>
 
 <h2 class="sec" id="formacao">Education</h2>
 
-<p class="sum">Master's in Innovation in Educational Technologies (PPGITE/UFRN), bachelor's in Public Policy Management (UFRN), teaching degree in Philosophy (UFRN) and MBA in Computer Networks (ESAB). In progress: Data Science (UNIVESP) and a Residency in Artificial Intelligence (Eldorado and PUC-Campinas).</p>
+<p class="sum">My education covers the three axes: Master's in Innovation in Educational Technologies (PPGITE/UFRN), bachelor's in Public Policy Management (UFRN), teaching degree in Philosophy (UFRN) and MBA in Computer Networks (ESAB). In progress: Data Science (UNIVESP) and a Residency in Artificial Intelligence (Eldorado and PUC-Campinas).</p>
 
 <details class="ct-wrap">
 <summary>Technical skills</summary>
 <div class="ct">
-  <div class="cx"><b>Data engineering</b><span>Python (Pandas) · advanced SQL · R · GCP BigQuery · Apache Parquet · ETL/ELT pipelines · government microdata · legacy-system migration</span></div>
-  <div class="cx"><b>Statistics, modeling and evaluation</b><span>Scikit-learn · predictive modeling (dropout risk) · time series (Holt, ARIMA) · long-term scenarios · learning analytics · composite indicators</span></div>
-  <div class="cx"><b>Visualization and BI</b><span>Looker · Power BI · executive dashboards for education departments · territorial dashboards · indicator catalogs</span></div>
-  <div class="cx"><b>Sources and datasets</b><span>IBGE · PNAD · CAGED · RAIS · IDEB · IPEA · OECD/PISA · UNDP · World Bank · municipal and regional analysis</span></div>
-  <div class="cx"><b>Generative AI and LLMs</b><span>open-weight models · multi-stage pipelines · hybrid RAG (BGE-m3, BM25, Cross-Encoder) · sqlite-vec · ontologies · LoRA/QLoRA · Pydantic · JSON Schema · responsible AI</span></div>
-  <div class="cx"><b>Data and IT governance</b><span>DAMA-DMBOK · ISO/IEC 38500 · COBIT 2019 · ITIL 4 · LGPD/DPIA · e-PING · EMIS · risk matrix · readiness criteria</span></div>
-  <div class="cx"><b>Product and projects</b><span>Product Ownership · backlog and prioritization · PMBOK 7 · sprints · BPMN 2.0 · training of managers</span></div>
-  <div class="cx"><b>Curriculum and platforms</b><span>BNCC Computing · computational thinking · vocational education · STEAM · PNLD · Moodle · H5P · SCORM · cmi5 · xAPI · Scratch · micro:bit · Arduino</span></div>
+  <p class="ax" style="--c:#0E7C86;--o:0">Innovation</p>
+  <p class="ax" style="--c:#DC2A17;--o:10">Governance</p>
+  <p class="ax" style="--c:#1b1b4d;--o:20">Technology</p>
+
+  <div class="cx" style="--c:#0E7C86;--o:1"><b>Curriculum and Computing in schools</b><em>Curriculum policies turned into frameworks, matrices and learning paths.</em><span>BNCC Computing · computational thinking · STEAM · vocational education and learning pathways · PNLD · digital games · unplugged computing · Scratch and Scratch Jr · micro:bit · Arduino · Tinkercad · Teachable Machine</span></div>
+  <div class="cx" style="--c:#DC2A17;--o:11"><b>Data and IT governance</b><em>Who decides, under which rule and to which standard.</em><span>DAMA-DMBOK · ISO/IEC 38500 · COBIT 2019 · ITIL 4 · e-PING · EMIS · interoperability · RACI matrix · readiness criteria · system transition and insourcing</span></div>
+  <div class="cx" style="--c:#1b1b4d;--o:21"><b>Data engineering</b><em>Reliable pipelines built on public microdata.</em><span>Python (Pandas) · advanced SQL · R · GCP BigQuery · Apache Parquet · ETL/ELT pipelines · legacy-system migration · microdata from the School Census, Saeb, IBGE/PNAD, CAGED and RAIS</span></div>
+
+  <div class="cx" style="--c:#0E7C86;--o:2"><b>Teacher training and distance learning</b><em>Online training designed and run at scale.</em><span>Moodle · tutoring and pedagogical mediation · learning-material production · learning paths · training of managers · H5P · SCORM · cmi5 · xAPI · adoption routines in school networks</span></div>
+  <div class="cx" style="--c:#DC2A17;--o:12"><b>Data protection and responsible AI</b><em>Compliance and traceability by design.</em><span>LGPD · DPIA (RIPD) · privacy by design · risk matrix · responsible AI · deterministic output validation · controlled ontology · AI evaluation rubrics · editorial governance</span></div>
+  <div class="cx" style="--c:#1b1b4d;--o:22"><b>Data science and visualization</b><em>Models, scenarios and dashboards for decision-making.</em><span>Scikit-learn · predictive modeling (dropout risk) · time series (Holt, ARIMA) · long-term scenarios · territorial analysis · Looker · Power BI · executive and territorial dashboards · IPEA, OECD/PISA, UNDP and World Bank data</span></div>
+
+  <div class="cx" style="--c:#0E7C86;--o:3"><b>Product and projects</b><em>From the network's needs to technical requirements and delivery.</em><span>Product Ownership · backlog and prioritization · roadmap · PMBOK 7 · sprints · BPMN 2.0 · delivery, risk and dependency matrix · translating needs into requirements</span></div>
+  <div class="cx" style="--c:#DC2A17;--o:13"><b>Monitoring, evaluation and learning</b><em>Indicators that show whether policy reached the school.</em><span>indicator framework and catalog · composite indicators · baselines and targets · learning analytics · rubrics and digital portfolios · progress indices (IPPC) · program evaluation · Saeb, Ideb and the School Census</span></div>
+  <div class="cx" style="--c:#1b1b4d;--o:23"><b>Generative AI and LLMs</b><em>AI engines grounded in sources and auditable.</em><span>open-weight models · multi-stage pipelines · hybrid RAG (BGE-m3, BM25, Cross-Encoder) · sqlite-vec · ontologies · LoRA/QLoRA · Pydantic · JSON Schema</span></div>
 </div>
 </details>
 
-<p class="close"><strong>Do you have an innovation, technology or data project in your school network or program?</strong> Describe the context and timeline in a few lines, and I will reply with a proposal for a conversation.</p>
+<p class="close"><strong>Do you have an innovation, governance or technology project in your school network or program?</strong> Describe the context and timeline in a few lines, and I will reply with a proposal for a conversation.</p>
 
 <nav class="btns" aria-label="Contact and profiles">
   <a href="mailto:carlosarturguimaraes@protonmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
