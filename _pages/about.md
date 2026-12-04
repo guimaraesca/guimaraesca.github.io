@@ -3,8 +3,8 @@ layout: about
 title: sobre
 permalink: /
 alt: /en/
-seo_title: Carlos Artur Guimarães — Inovação, governança e tecnologia para a educação pública
-subtitle: <strong>Inovação, Governança e Tecnologia</strong>
+seo_title: Carlos Artur Guimarães — Inovação, governança e transformação digital para a educação pública
+subtitle: <strong>Inovação, Governança e Transformação Digital</strong>
 
 profile:
   align: right
@@ -81,21 +81,22 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 
 <p class="kicker">Mais de 15 anos na educação pública: <em>da sala de aula às redes, às secretarias e ao Ministério da Educação.</em></p>
 
-<p class="lead">Sou Carlos Artur Guimarães, consultor de <strong>inovação, governança e tecnologia para a educação pública</strong>. Ajudo secretarias de educação, o MEC, organismos multilaterais e institutos a levar uma política do desenho até a escola: inovar no que se ensina e em como se forma quem ensina, governar os dados que sustentam as decisões e adotar tecnologias que a rede consegue operar. Trabalho entre quem formula a política, quem opera os sistemas e quem presta contas, para que cada decisão possa ser auditada e cada mudança chegue de fato à sala de aula.</p>
+<p class="lead">Sou Carlos Artur Guimarães, consultor de <strong>inovação, governança e transformação digital para a educação pública</strong>. Ajudo secretarias de educação, o MEC, organismos multilaterais e institutos a levar uma política do desenho até a escola: inovar no que se ensina e em como se forma quem ensina, governar os dados que sustentam as decisões e conduzir a transformação digital com tecnologias que a rede consegue operar. Trabalho entre quem formula a política, quem opera os sistemas e quem presta contas, para que cada decisão possa ser auditada e cada mudança chegue de fato à sala de aula.</p>
 
-<p class="lead">Os três eixos se desdobram em cinco frentes:</p>
+<p class="lead">Os três eixos se desdobram em seis frentes:</p>
 
 <ol class="fr">
-  <li style="--c:#0E7C86"><span class="tag">Inovação</span><b>Inovação curricular e formação docente:</b> pensamento computacional, BNCC Computação, STEAM, jogos digitais e itinerários formativos do Novo Ensino Médio, do currículo à formação de quem ensina. Exemplos: o currículo de Computação da rede municipal do Recife (<a href="{% link _projects/4_educacode.md %}">EducaCode</a>, com a OEI), o eixo STEAM com o MEC e o Banco Mundial e o PENSA-RN, programa estadual de formação docente em pensamento computacional.</li>
-  <li style="--c:#DC2A17"><span class="tag">Governança</span><b>Governança de dados (EMIS):</b> diagnóstico de maturidade, modelo de dados, papéis e responsabilidades (RACI), interoperabilidade e LGPD desde o desenho. Exemplos: o <a href="{% link _projects/1_mec.md %}">Gestão Presente / SGP 2.0</a> (MEC/UNESCO), com a transição técnica até a internalização na Dataprev, e a integração de dados do Pé-de-Meia e da Busca Ativa Escolar.</li>
-  <li style="--c:#DC2A17"><span class="tag">Governança</span><b>Monitoramento, avaliação e aprendizagem (MEL):</b> matrizes de indicadores, linhas de base, monitoramento de programas e avaliação de resultados, com Saeb, Ideb e Censo Escolar como matéria-prima. Exemplos: o <a href="{% link _projects/2_sigae.md %}">SIGAE</a>, produto de dados que apoia o Jovem de Futuro (Instituto Unibanco), a redução da evasão escolar (OEI/SEDUC-RS) e os cenários do <a href="{% link _projects/3_goias.md %}">Goiás 2050</a> (Instituto Sapien).</li>
-  <li style="--c:#1b1b4d"><span class="tag">Tecnologia</span><b>Tecnologias educacionais:</b> ambientes virtuais, EAD e transformação digital de redes e de serviços públicos. Exemplos: a coordenação de tutoria e de mediadores no <a href="{% link _projects/6_imd.md %}">IMD/UFRN</a> e no IFRN, o Escola Digital e Conectada (Brasscom) e o Ceará Mais Digital (SEPLAG-CE/BID).</li>
-  <li style="--c:#1b1b4d"><span class="tag">Tecnologia</span><b>IA aplicada à educação:</b> IA generativa auditável, com RAG, validação de saídas e governança editorial, para que o conteúdo produzido com IA possa ser revisado e rastreado. Exemplo: o <a href="{% link _projects/5_trilhaia.md %}">TRILHA-IA</a>, motor de IA generativa para livro didático na coleção Educação Digital (Hachura e ImagiMaker, PNLD 2027).</li>
+  <li style="--c:#0E7C86"><span class="tag">Inovação</span><b>Inovação curricular e formação docente:</b> pensamento computacional, BNCC Computação, STEAM, jogos digitais, EPT e itinerários formativos do Novo Ensino Médio, do currículo à formação de quem ensina. Exemplos: o currículo de Computação da rede municipal do Recife (<a href="{% link _projects/4_educacode.md %}">EducaCode</a>, com a OEI), o eixo STEAM com o MEC e o Banco Mundial e o PENSA-RN, programa estadual de formação docente em pensamento computacional.</li>
+  <li style="--c:#0E7C86"><span class="tag">Inovação</span><b>Recursos educacionais digitais e EAD:</b> material didático, livro didático e cursos a distância desenhados para ensinar com tecnologia. Exemplos: a coleção Educação Digital do PNLD 2027 (Hachura e ImagiMaker) e quase uma década de EAD no <a href="{% link _projects/6_imd.md %}">IMD/UFRN</a> e no IFRN, coordenando tutoria e professores mediadores.</li>
+  <li style="--c:#DC2A17"><span class="tag">Governança</span><b>Governança de dados e de TI (EMIS):</b> diagnóstico de maturidade, modelo de dados, papéis e responsabilidades (RACI), interoperabilidade e LGPD desde o desenho. Exemplos: o <a href="{% link _projects/1_mec.md %}">Gestão Presente / SGP 2.0</a> (MEC/UNESCO), com a transição técnica até a internalização na Dataprev, e a integração de dados do Pé-de-Meia e da Busca Ativa Escolar.</li>
+  <li style="--c:#DC2A17"><span class="tag">Governança</span><b>Monitoramento, avaliação e aprendizagem (MEL):</b> matrizes de indicadores, linhas de base, monitoramento de programas e avaliação de resultados, com Saeb, Ideb e Censo Escolar como matéria-prima. Exemplos: a redução da evasão escolar (OEI/SEDUC-RS), os cenários do <a href="{% link _projects/3_goias.md %}">Goiás 2050</a> (Instituto Sapien) e o catálogo de indicadores do SIGAE (Instituto Unibanco).</li>
+  <li style="--c:#1b1b4d"><span class="tag">Transformação Digital</span><b>Tecnologias digitais e produtos públicos:</b> transformação digital de redes e de serviços públicos, com gestão de produto e de projetos, da demanda da rede ao sistema em operação. Exemplos: o Ceará Mais Digital (SEPLAG-CE/BID), o Escola Digital e Conectada (Brasscom) e o trabalho de Product Owner no <a href="{% link _projects/2_sigae.md %}">SIGAE</a>, produto de dados que apoia o Jovem de Futuro, e no SGP 2.0.</li>
+  <li style="--c:#1b1b4d"><span class="tag">Transformação Digital</span><b>Dados e IA aplicada:</b> engenharia e ciência de dados, painéis e IA generativa auditável, com RAG, validação de saídas e governança editorial, para que o conteúdo produzido com IA possa ser revisado e rastreado. Exemplos: os pipelines, os painéis e o modelo de risco de evasão do SIGAE e o <a href="{% link _projects/5_trilhaia.md %}">TRILHA-IA</a>, motor de IA generativa para livro didático.</li>
 </ol>
 
 <h2 class="sec" id="como-trabalho">Como trabalho</h2>
 
-<p class="sum">Em cada projeto, inovação, governança e tecnologia avançam juntas em quatro etapas encadeadas, e a última alimenta de novo a primeira:</p>
+<p class="sum">Em cada projeto, inovação, governança e transformação digital avançam juntas em quatro etapas encadeadas, e a última alimenta de novo a primeira:</p>
 
 <ol class="st">
   <li><strong>Diagnóstico:</strong> o problema educacional a resolver, as fontes e os fluxos de dados e a maturidade de governança (DAMA-DMBOK, ISO/IEC 38500).</li>
@@ -125,23 +126,23 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 <div class="ct">
   <p class="ax" style="--c:#0E7C86;--o:0">Inovação</p>
   <p class="ax" style="--c:#DC2A17;--o:10">Governança</p>
-  <p class="ax" style="--c:#1b1b4d;--o:20">Tecnologia</p>
+  <p class="ax" style="--c:#1b1b4d;--o:20">Transformação Digital</p>
 
-  <div class="cx" style="--c:#0E7C86;--o:1"><b>Currículo e Computação na escola</b><em>Políticas curriculares traduzidas em matrizes, frameworks e trilhas.</em><span>BNCC Computação · pensamento computacional · STEAM · EPT e itinerários formativos · PNLD · jogos digitais · computação desplugada · Scratch e Scratch Jr · micro:bit · Arduino · Tinkercad · Teachable Machine</span></div>
+  <div class="cx" style="--c:#0E7C86;--o:1"><b>Currículo e Computação na escola</b><em>Políticas curriculares traduzidas em matrizes, frameworks e trilhas.</em><span>BNCC Computação · pensamento computacional · STEAM · EPT e itinerários formativos · jogos digitais · computação desplugada · Scratch e Scratch Jr · micro:bit · Arduino · Tinkercad · Teachable Machine</span></div>
   <div class="cx" style="--c:#DC2A17;--o:11"><b>Governança de dados e de TI</b><em>Quem decide, com que regra e com que padrão.</em><span>DAMA-DMBOK · ISO/IEC 38500 · COBIT 2019 · ITIL 4 · e-PING · EMIS · interoperabilidade · matriz RACI · critérios de prontidão · transição e internalização de sistemas</span></div>
-  <div class="cx" style="--c:#1b1b4d;--o:21"><b>Engenharia de dados</b><em>Pipelines confiáveis a partir de microdados públicos.</em><span>Python (Pandas) · SQL avançado · R · GCP BigQuery · Apache Parquet · pipelines ETL/ELT · migração de sistemas legados · microdados do Censo Escolar, Saeb, IBGE/PNAD, CAGED e RAIS</span></div>
+  <div class="cx" style="--c:#1b1b4d;--o:21"><b>Produto e projetos</b><em>Da demanda da rede ao produto digital em operação.</em><span>Product Ownership · backlog e priorização · roadmap · PMBOK 7 · sprints · BPMN 2.0 · matriz de entregas, riscos e dependências · tradução de demandas em requisitos · migração de sistemas legados</span></div>
 
-  <div class="cx" style="--c:#0E7C86;--o:2"><b>Formação docente e EAD</b><em>Formação a distância desenhada e operada em escala.</em><span>Moodle · tutoria e mediação pedagógica · produção de material didático · trilhas formativas · formação de gestores · H5P · SCORM · cmi5 · xAPI · rotinas de adoção nas redes</span></div>
+  <div class="cx" style="--c:#0E7C86;--o:2"><b>Formação docente e EAD</b><em>Formação a distância desenhada e operada em escala.</em><span>Moodle · tutoria e mediação pedagógica · coordenação de professores mediadores · trilhas formativas · formação docente com desenvolvimento de jogos digitais · formação de gestores · rotinas de adoção nas redes</span></div>
   <div class="cx" style="--c:#DC2A17;--o:12"><b>Proteção de dados e IA responsável</b><em>Conformidade e rastreabilidade desde o desenho.</em><span>LGPD · RIPD · privacidade desde a concepção · matriz de riscos · IA responsável · validação determinística de saídas · ontologia controlada · rubricas de avaliação de IA · governança editorial</span></div>
-  <div class="cx" style="--c:#1b1b4d;--o:22"><b>Ciência de dados e visualização</b><em>Modelos, cenários e painéis para a decisão.</em><span>Scikit-learn · modelagem preditiva (risco de evasão) · séries temporais (Holt, ARIMA) · cenários de longo prazo · análise territorial · Looker · Power BI · painéis executivos e territoriais · bases IPEA, OCDE/PISA, PNUD e Banco Mundial</span></div>
+  <div class="cx" style="--c:#1b1b4d;--o:22"><b>Dados</b><em>Pipelines, modelos e painéis para a decisão.</em><span>Python (Pandas) · SQL avançado · R · GCP BigQuery · Apache Parquet · pipelines ETL/ELT · Scikit-learn · modelagem preditiva (risco de evasão) · séries temporais (Holt, ARIMA) · Looker · Power BI · microdados do Censo Escolar, Saeb, IBGE/PNAD, CAGED e RAIS</span></div>
 
-  <div class="cx" style="--c:#0E7C86;--o:3"><b>Produto e projetos</b><em>Da demanda da rede ao requisito técnico e à entrega.</em><span>Product Ownership · backlog e priorização · roadmap · PMBOK 7 · sprints · BPMN 2.0 · matriz de entregas, riscos e dependências · tradução de demandas em requisitos</span></div>
-  <div class="cx" style="--c:#DC2A17;--o:13"><b>Monitoramento, avaliação e aprendizagem</b><em>Indicadores que mostram se a política chegou à escola.</em><span>matriz e catálogo de indicadores · indicadores compostos · linha de base e metas · learning analytics · rubricas e portfólio digital · índices de progresso (IPPC) · avaliação de programas · Saeb, Ideb e Censo Escolar</span></div>
+  <div class="cx" style="--c:#0E7C86;--o:3"><b>Recursos educacionais digitais</b><em>Conteúdo didático pensado para ensinar com tecnologia.</em><span>PNLD · livro didático e coleções digitais · material didático para EAD · objetos de aprendizagem interativos · H5P · SCORM · cmi5 · xAPI · interoperabilidade editorial e pedagógica</span></div>
+  <div class="cx" style="--c:#DC2A17;--o:13"><b>Monitoramento, avaliação e aprendizagem</b><em>Indicadores que mostram se a política chegou à escola.</em><span>matriz e catálogo de indicadores · indicadores compostos · linha de base e metas · learning analytics · rubricas e portfólio digital · índices de progresso (IPPC) · avaliação de programas · cenários de longo prazo · Saeb, Ideb e Censo Escolar</span></div>
   <div class="cx" style="--c:#1b1b4d;--o:23"><b>IA generativa e LLMs</b><em>Motores de IA ancorados em fonte e auditáveis.</em><span>modelos open-weight · pipelines multietapa · RAG híbrido (BGE-m3, BM25, Cross-Encoder) · sqlite-vec · ontologias · LoRA/QLoRA · Pydantic · JSON Schema</span></div>
 </div>
 </details>
 
-<p class="close"><strong>Tem um projeto de inovação, governança ou tecnologia na sua rede ou no seu programa?</strong> Conte em poucas linhas o contexto e o prazo, e respondo com uma proposta de conversa.</p>
+<p class="close"><strong>Tem um projeto de inovação, governança ou transformação digital na sua rede ou no seu programa?</strong> Conte em poucas linhas o contexto e o prazo, e respondo com uma proposta de conversa.</p>
 
 <nav class="btns" aria-label="Contato e perfis">
   <a href="mailto:carlosarturguimaraes@protonmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>E-mail</a>

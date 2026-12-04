@@ -1,17 +1,17 @@
 {% comment %}
   ProfessionalService JSON-LD for the home pages (/ and /en/).
   Only text that already appears on the site; no prices, ratings or reviews.
-  Name = the page's seo_title; serviceType = the five fronts, tagged by axis.
+  Name = the page's seo_title; serviceType = the six fronts, tagged by axis.
 {% endcomment %}
 {% if page.lang == 'en' %}
   {% assign sv_name = page.seo_title %}
   {% assign sv_desc = page.description %}
-  {% assign sv_types = 'Innovation: curriculum innovation and teacher training|Governance: data governance (EMIS)|Governance: monitoring, evaluation and learning (MEL)|Technology: educational technologies|Technology: AI applied to education' | split: '|' %}
+  {% assign sv_types = 'Innovation: curriculum innovation and teacher training|Innovation: digital learning resources and distance learning|Governance: data and IT governance (EMIS)|Governance: monitoring, evaluation and learning (MEL)|Digital transformation: digital technologies and public products|Digital transformation: data and applied AI' | split: '|' %}
   {% assign sv_lang = 'en' %}
 {% else %}
   {% assign sv_name = page.seo_title %}
   {% assign sv_desc = site.description | strip %}
-  {% assign sv_types = 'Inovação: inovação curricular e formação docente|Governança: governança de dados (EMIS)|Governança: monitoramento, avaliação e aprendizagem (MEL)|Tecnologia: tecnologias educacionais|Tecnologia: IA aplicada à educação' | split: '|' %}
+  {% assign sv_types = 'Inovação: inovação curricular e formação docente|Inovação: recursos educacionais digitais e EAD|Governança: governança de dados e de TI (EMIS)|Governança: monitoramento, avaliação e aprendizagem (MEL)|Transformação Digital: tecnologias digitais e produtos públicos|Transformação Digital: dados e IA aplicada' | split: '|' %}
   {% assign sv_lang = 'pt-BR' %}
 {% endif %}
 <script type="application/ld+json">
