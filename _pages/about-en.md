@@ -14,8 +14,10 @@ profile:
   image: prof_pic.png
   image_circular: false
   more_info: >
-    <p>Data Science · Applied AI · Data governance (EMIS)</p>
-    <p>Consulting · technical advisory · review panels</p>
+    <p class="mi-lead">I help education secretariats, Brazil's Ministry of Education, multilateral organizations and foundations innovate with technology and data, from the curriculum to the classroom and from the data's origin to the monitoring dashboard.</p>
+    <p class="mi-sub">I design, implement and follow up solutions that turn education data into auditable decisions and into evidence that policy has reached the school.</p>
+    <p class="mi-tags"><span>Educational innovation</span><span>Educational technologies</span><span>Applied AI</span><span>Monitoring, evaluation and learning (MEL)</span><span>Data governance (EMIS)</span></p>
+    <p class="mi-cta"><a href="mailto:carlosarturguimaraes@protonmail.com?subject=Project%20conversation"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Talk about a project</a></p>
 
 selected_papers: false
 social: true
@@ -71,48 +73,61 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 @media(max-width:991px){.og{grid-column:span 12}.og .tiles{flex-wrap:wrap}.og .tl{flex:1 0 84px}.og .tl.w{flex:2 0 172px}}
 @media(max-width:520px){.og .tiles{gap:5px}.og .tl{flex:1 0 70px;height:60px;padding:4px 5px}.og .tl.w{flex:2 0 145px}.og img{height:calc(56px / var(--sq,1))}}
 @media(prefers-reduced-motion:reduce){.btns a{transition:none}}
+/* bloco sob a foto (captação) */
+.post .profile .more-info{font-family:inherit;text-align:left;margin-top:.75rem}
+.post .profile .more-info p{display:block;margin:0 0 .55rem;font-family:inherit}
+.post .profile .more-info .mi-lead{font-size:.9rem;line-height:1.5;font-weight:600}
+.post .profile .more-info .mi-sub{font-size:.82rem;line-height:1.5;opacity:.85}
+.post .profile .more-info .mi-tags{display:flex;flex-wrap:wrap;gap:4px}
+.mi-tags span{font-family:var(--mono,ui-monospace,monospace);font-size:.62rem;letter-spacing:.03em;line-height:1.5;padding:2px 7px;border:1px solid rgba(127,127,127,.35);border-radius:999px}
+.mi-cta a{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:600;padding:7px 14px;border-radius:999px;background:#DC2A17;color:#fff!important;text-decoration:none!important;transition:background .15s ease}
+.mi-cta a:hover{background:#b8200f}
+.fr a{color:inherit;text-decoration:underline;text-decoration-color:rgba(127,127,127,.55);text-underline-offset:2px}
+/* etapas do método */
+.st{margin:.2rem 0 .8rem;padding-left:1.3rem;font-size:.92rem;line-height:1.6;max-width:62rem}
+.st li{margin-bottom:.25rem}
+/* fechamento */
+.close{font-size:.96rem;line-height:1.65;margin:1.4rem 0 .2rem;padding-top:.9rem;border-top:1px solid rgba(127,127,127,.18);clear:both}
 </style>
 
 <p class="kicker">More than 15 years in educational technology and innovation: <em>from the classroom to school networks, education secretariats and Brazil's Ministry of Education.</em></p>
 
-<p class="lead">I am Carlos Artur Guimarães, <strong>a consultant in educational technology, data and AI for public education</strong>. My work is organized in five areas:</p>
+<p class="lead">I am Carlos Artur Guimarães, <strong>a consultant in innovation, technology and data for public education</strong>. I started as a teacher, coordinated distance learning, worked on curriculum reforms and today help design, implement and monitor policies with reliable data. I work between those who design policy, those who run the systems and those who are accountable for results, so that every decision can be audited and every change actually reaches the school. My work is organized in five areas:</p>
 
 <ol class="fr">
-  <li style="--c:#5A5A72"><b>Educational technology and distance learning:</b> coordination of tutors and mediators at IMD/UFRN and IFRN, in technical, undergraduate and graduate programs.</li>
-  <li style="--c:#1b1b4d"><b>Curriculum and teacher training:</b> computational thinking, Brazil's Computing standards (BNCC Computação), digital games and upper-secondary learning pathways.</li>
-  <li style="--c:#DC2A17"><b>Education data and governance:</b> EMIS, indicators, LGPD (Brazil's data protection law) and assessment data (Saeb, Ideb and the School Census).</li>
-  <li style="--c:#1b1b4d"><b>Public policy and program evaluation:</b> design, implementation and evaluation in school networks, education secretariats and the Ministry of Education.</li>
-  <li style="--c:#0E7C86"><b>AI applied to education:</b> auditable generative AI, with RAG, output validation and editorial governance.</li>
+  <li style="--c:#1b1b4d"><b>Educational and curriculum innovation:</b> curriculum and teacher training in computational thinking, Brazil's Computing standards (BNCC Computação), STEAM, digital games and the learning pathways of the New Secondary School. Examples: the Computing curriculum for Recife's municipal network (<a href="{% link _projects/4_educacode.md %}">EducaCode</a>, with OEI), the STEAM strand with the Ministry of Education and the World Bank, and PENSA-RN, a state teacher-training program in computational thinking.</li>
+  <li style="--c:#5A5A72"><b>Educational technologies:</b> virtual learning environments, distance learning and the digital transformation of school networks and public services, from coordinating tutors and mediators at <a href="{% link _projects/6_imd.md %}">IMD/UFRN</a> and IFRN to programs such as Escola Digital e Conectada (Brasscom) and Ceará Mais Digital (SEPLAG-CE/IDB).</li>
+  <li style="--c:#0E7C86"><b>AI applied to education:</b> auditable generative AI, with RAG, output validation and editorial governance, so that AI-produced content can be reviewed and traced. Example: <a href="{% link _projects/5_trilhaia.md %}">TRILHA-IA</a>, a generative-AI engine for textbooks in the Educação Digital collection (Hachura and ImagiMaker, PNLD 2027).</li>
+  <li style="--c:#1b1b4d"><b>Monitoring, evaluation and learning (MEL):</b> indicator frameworks, baselines, program monitoring and results evaluation, with Saeb, Ideb and the School Census as raw material. Examples: <a href="{% link _projects/2_sigae.md %}">SIGAE</a>, a data product supporting Jovem de Futuro (Instituto Unibanco), school-dropout reduction (OEI/SEDUC-RS) and <a href="{% link _projects/3_goias.md %}">Goiás 2050</a> (Instituto Sapien).</li>
+  <li style="--c:#DC2A17"><b>Data governance (EMIS):</b> maturity assessment, data model, roles and responsibilities (RACI), interoperability and data protection by design (LGPD). Examples: <a href="{% link _projects/1_mec.md %}">Gestão Presente / SGP 2.0</a> (Ministry of Education/UNESCO) and data integration for Pé-de-Meia and Busca Ativa Escolar.</li>
 </ol>
-
-<p class="lead">I have worked across teaching, research and outreach, from technical and secondary education to higher education: classroom teaching, distance-learning coordination, published papers and university outreach training (PENSA-RN, PROEX).</p>
-
-<p class="lead">Programs and policies I have worked or work on: the New Secondary School and its learning pathways (STEAM, technical and vocational education), BNCC and BNCC Computação, the national textbook program (PNLD), Gestão Presente, Jovem de Futuro, Pé de Meia and Busca Ativa Escolar (data integration), Escola Digital e Conectada and Ceará Mais Digital.</p>
-
-<p class="lead">I work at the interface between policy design, systems operation and accountability, with reliable data and decisions that can be audited. Saeb, Ideb and the School Census are the raw material of my work, from the pipeline to the dashboard and to training the people who will use them. Based between Natal and São Paulo.</p>
-
-<nav class="btns" aria-label="Contact and profiles">
-  <a href="mailto:carlosarturguimaraes@protonmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
-  <a href="https://www.linkedin.com/in/carlosarturguimaraes" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
-  <a href="http://lattes.cnpq.br/8972138029785555" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Lattes<span class="sr-only"> (opens in a new tab)</span></a>
-</nav>
-<p class="avail">Available for consulting, technical advisory and review panels.</p>
-
-<h2 class="sec">Institutions I have worked with</h2>
-
-{% include org-wall.liquid lang="en" %}
 
 <h2 class="sec" id="como-trabalho">How I work</h2>
 
-<p class="sum">I work in four linked stages, where the output of each one is the input of the next. In <strong>diagnosis</strong>, I map sources, data flows and governance maturity (DAMA-DMBOK, ISO/IEC 38500). In <strong>architecture</strong>, I define the data model, business rules, interoperability, roles and responsibilities (RACI), with data protection by design. In <strong>implementation</strong>, I build pipelines, systems and routines together with the network's teams, training the people who will run them. In <strong>indicators</strong>, I deliver a comparable catalog, dashboards for secretariats, regional offices and schools, and continuous monitoring: the evidence that change has reached the school.</p>
+<p class="sum">Every project goes through four linked stages, and the last one feeds back into the first:</p>
 
-<h2 class="sec" id="formacao">Education</h2>
+<ol class="st">
+  <li><strong>Diagnosis:</strong> the educational problem to solve, data sources and flows, and governance maturity (DAMA-DMBOK, ISO/IEC 38500).</li>
+  <li><strong>Architecture:</strong> data model, business rules, interoperability and roles and responsibilities (RACI), with data protection by design.</li>
+  <li><strong>Implementation:</strong> pipelines, systems and routines built with the network's teams, training the people who will run them.</li>
+  <li><strong>Monitoring, evaluation and learning:</strong> a comparable indicator catalog, dashboards for secretariats, regional offices and schools, and review cycles that feed what was learned back into policy design.</li>
+</ol>
 
-<p class="sum">Master's in Innovation in Educational Technologies (PPGITE/UFRN), bachelor's in Public Policy Management (UFRN), teaching degree in Philosophy (UFRN) and MBA in Computer Networks (ESAB). In progress: bachelor's in Data Science (UNIVESP) and a Residency in Artificial Intelligence (Eldorado and PUC-Campinas).</p>
+<h2 class="sec">Institutions I have worked with</h2>
+
+<p class="sum">This work was done with governments, multilateral organizations, nonprofits, companies and universities:</p>
+
+{% include org-wall.liquid lang="en" %}
 
 <h2 class="sec" id="trajetoria">Career</h2>
 
-<p class="sum">I started in the classroom, as a teacher in the Rio Grande do Norte state network, and spent nine years in distance learning (2012–2021), coordinating tutors and mediators at IMD/UFRN and IFRN, with roles at UNIFACEX, the Natal Health Department and Kroton · Pitágoras. From 2020 to 2025, I worked on data, product and education policy at SmartMetropolis (IMD), HUB-UnB/Ebserh, Brasscom, with the Ministry of Education and the World Bank, at Instituto Unibanco (SIGAE) and with OEI in Recife (EducaCode). Since 2025, I have worked as a consultant in data governance and AI: MEC and UNESCO (Gestão Presente / SGP 2.0), Hachura and ImagiMaker (TRILHA-IA), Tomara, Instituto Sapien (Goiás 2050), SEPLAG-CE with the IDB (Ceará Mais Digital) and OEI with SEDUC-RS (reducing school dropout).</p>
+<p class="sum">I started as a teacher in the Rio Grande do Norte state network, in technical and vocational education. From 2012 to 2021, I worked in distance learning. At the Instituto Metrópole Digital (IMD/UFRN), I coordinated tutors and mediating teachers in technical, undergraduate and graduate programs, produced learning materials for online technical courses and coordinated projects at GAMEDU, on digital games and education (2014–2017). At IFRN, I was a mediating teacher and tutoring coordinator (2018–2021). In that period I also worked at UNIFACEX, the Natal Health Department and Kroton · Pitágoras.</p>
+
+<p class="sum">From 2020 to 2025, I worked on data, product and education policy at SmartMetropolis (IMD), HUB-UnB/Ebserh, Brasscom, with the Ministry of Education and the World Bank, at Instituto Unibanco (SIGAE) and with OEI in Recife (EducaCode). Since 2025, I have worked as a consultant in data governance, MEL and AI, on projects with the Ministry of Education and UNESCO (Gestão Presente / SGP 2.0), Hachura and ImagiMaker (TRILHA-IA), Tomara, Instituto Sapien (Goiás 2050), SEPLAG-CE and the IDB (Ceará Mais Digital) and OEI and SEDUC-RS (reducing school dropout).</p>
+
+<h2 class="sec" id="formacao">Education</h2>
+
+<p class="sum">Master's in Innovation in Educational Technologies (PPGITE/UFRN), bachelor's in Public Policy Management (UFRN), teaching degree in Philosophy (UFRN) and MBA in Computer Networks (ESAB). In progress: Data Science (UNIVESP) and a Residency in Artificial Intelligence (Eldorado and PUC-Campinas).</p>
 
 <details class="ct-wrap">
 <summary>Technical skills</summary>
@@ -128,4 +143,13 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 </div>
 </details>
 
-<p class="foot"><span>Contact: <a href="mailto:carlosarturguimaraes@protonmail.com">carlosarturguimaraes@protonmail.com</a></span><a href="{{ '/' | relative_url }}" hreflang="pt-BR">🌐 Português</a></p>
+<p class="close"><strong>Do you have an innovation, technology or data project in your school network or program?</strong> Describe the context and timeline in a few lines, and I will reply with a proposal for a conversation.</p>
+
+<nav class="btns" aria-label="Contact and profiles">
+  <a href="mailto:carlosarturguimaraes@protonmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
+  <a href="https://www.linkedin.com/in/carlosarturguimaraes" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
+  <a href="http://lattes.cnpq.br/8972138029785555" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Lattes<span class="sr-only"> (opens in a new tab)</span></a>
+</nav>
+<p class="avail">Available for consulting, technical advisory and review panels. Based between Natal and São Paulo.</p>
+
+<p class="foot"><a href="{{ '/' | relative_url }}" hreflang="pt-BR">🌐 Português</a></p>

@@ -11,8 +11,10 @@ profile:
   image: prof_pic.png
   image_circular: false
   more_info: >
-    <p>Ciência de Dados · IA aplicada · Governança (EMIS)</p>
-    <p>Consultorias · assessorias técnicas · bancas</p>
+    <p class="mi-lead">Ajudo secretarias de educação, o MEC, organismos multilaterais e institutos a inovar com tecnologia e dados, do currículo à sala de aula e da origem do dado ao painel de monitoramento.</p>
+    <p class="mi-sub">Desenho, implemento e acompanho soluções que transformam dados educacionais em decisões auditáveis e em evidência de que a política chegou à escola.</p>
+    <p class="mi-tags"><span>Inovação educacional</span><span>Tecnologias educacionais</span><span>IA aplicada</span><span>Monitoramento, avaliação e aprendizagem (MEL)</span><span>Governança de dados (EMIS)</span></p>
+    <p class="mi-cta"><a href="mailto:carlosarturguimaraes@protonmail.com?subject=Conversa%20sobre%20um%20projeto"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Conversar sobre um projeto</a></p>
 
 selected_papers: false
 social: true
@@ -68,48 +70,61 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 @media(max-width:991px){.og{grid-column:span 12}.og .tiles{flex-wrap:wrap}.og .tl{flex:1 0 84px}.og .tl.w{flex:2 0 172px}}
 @media(max-width:520px){.og .tiles{gap:5px}.og .tl{flex:1 0 70px;height:60px;padding:4px 5px}.og .tl.w{flex:2 0 145px}.og img{height:calc(56px / var(--sq,1))}}
 @media(prefers-reduced-motion:reduce){.btns a{transition:none}}
+/* bloco sob a foto (captação) */
+.post .profile .more-info{font-family:inherit;text-align:left;margin-top:.75rem}
+.post .profile .more-info p{display:block;margin:0 0 .55rem;font-family:inherit}
+.post .profile .more-info .mi-lead{font-size:.9rem;line-height:1.5;font-weight:600}
+.post .profile .more-info .mi-sub{font-size:.82rem;line-height:1.5;opacity:.85}
+.post .profile .more-info .mi-tags{display:flex;flex-wrap:wrap;gap:4px}
+.mi-tags span{font-family:var(--mono,ui-monospace,monospace);font-size:.62rem;letter-spacing:.03em;line-height:1.5;padding:2px 7px;border:1px solid rgba(127,127,127,.35);border-radius:999px}
+.mi-cta a{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:600;padding:7px 14px;border-radius:999px;background:#DC2A17;color:#fff!important;text-decoration:none!important;transition:background .15s ease}
+.mi-cta a:hover{background:#b8200f}
+.fr a{color:inherit;text-decoration:underline;text-decoration-color:rgba(127,127,127,.55);text-underline-offset:2px}
+/* etapas do método */
+.st{margin:.2rem 0 .8rem;padding-left:1.3rem;font-size:.92rem;line-height:1.6;max-width:62rem}
+.st li{margin-bottom:.25rem}
+/* fechamento */
+.close{font-size:.96rem;line-height:1.65;margin:1.4rem 0 .2rem;padding-top:.9rem;border-top:1px solid rgba(127,127,127,.18);clear:both}
 </style>
 
 <p class="kicker">Mais de 15 anos em tecnologia e inovação educacional: <em>da sala de aula às redes, às secretarias e ao Ministério da Educação.</em></p>
 
-<p class="lead">Sou Carlos Artur Guimarães, <strong>consultor em tecnologia educacional, dados e IA para a educação pública</strong>. Minha trajetória se organiza em cinco frentes:</p>
+<p class="lead">Sou Carlos Artur Guimarães, <strong>consultor em inovação, tecnologia e dados para a educação pública</strong>. Comecei como professor, coordenei educação a distância, atuei em reformas curriculares e hoje ajudo a desenhar, implementar e monitorar políticas com dados confiáveis. Trabalho entre quem formula a política, quem opera os sistemas e quem presta contas, para que cada decisão possa ser auditada e cada mudança chegue de fato à escola. Meu trabalho se organiza em cinco frentes:</p>
 
 <ol class="fr">
-  <li style="--c:#5A5A72"><b>Tecnologia educacional e EAD:</b> coordenação de tutoria e de mediadores no IMD/UFRN e no IFRN, em cursos técnicos, de graduação e de pós-graduação.</li>
-  <li style="--c:#1b1b4d"><b>Currículo e formação docente:</b> pensamento computacional, BNCC Computação, jogos digitais e itinerários formativos.</li>
-  <li style="--c:#DC2A17"><b>Dados educacionais e governança:</b> EMIS, indicadores, LGPD e dados de avaliação (Saeb, Ideb e Censo Escolar).</li>
-  <li style="--c:#1b1b4d"><b>Políticas públicas e avaliação de programas:</b> desenho, implementação e avaliação em redes, secretarias e no MEC.</li>
-  <li style="--c:#0E7C86"><b>IA aplicada à educação:</b> IA generativa auditável, com RAG, validação de saídas e governança editorial.</li>
+  <li style="--c:#1b1b4d"><b>Inovação educacional e curricular:</b> currículo e formação docente em pensamento computacional, BNCC Computação, STEAM, jogos digitais e itinerários formativos do Novo Ensino Médio. Exemplos: o currículo de Computação na rede municipal do Recife (<a href="{% link _projects/4_educacode.md %}">EducaCode</a>, com a OEI), o eixo STEAM com o MEC e o Banco Mundial e o PENSA-RN, programa estadual de formação docente em pensamento computacional.</li>
+  <li style="--c:#5A5A72"><b>Tecnologias educacionais:</b> ambientes virtuais, EAD e transformação digital de redes e serviços públicos, da coordenação de tutoria e de mediadores no <a href="{% link _projects/6_imd.md %}">IMD/UFRN</a> e no IFRN a programas como Escola Digital e Conectada (Brasscom) e Ceará Mais Digital (SEPLAG-CE/BID).</li>
+  <li style="--c:#0E7C86"><b>IA aplicada à educação:</b> IA generativa auditável, com RAG, validação de saídas e governança editorial, para que o conteúdo produzido com IA possa ser revisado e rastreado. Exemplo: <a href="{% link _projects/5_trilhaia.md %}">TRILHA-IA</a>, motor de IA generativa para livro didático na coleção Educação Digital (Hachura e ImagiMaker, PNLD 2027).</li>
+  <li style="--c:#1b1b4d"><b>Monitoramento, avaliação e aprendizagem (MEL):</b> matrizes de indicadores, linhas de base, monitoramento de programas e avaliação de resultados, com Saeb, Ideb e Censo Escolar como matéria-prima. Exemplos: o <a href="{% link _projects/2_sigae.md %}">SIGAE</a>, produto de dados que apoia o Jovem de Futuro (Instituto Unibanco), a redução da evasão escolar (OEI/SEDUC-RS) e o <a href="{% link _projects/3_goias.md %}">Goiás 2050</a> (Instituto Sapien).</li>
+  <li style="--c:#DC2A17"><b>Governança de dados (EMIS):</b> diagnóstico de maturidade, modelo de dados, papéis e responsabilidades (RACI), interoperabilidade e LGPD desde o desenho. Exemplos: o <a href="{% link _projects/1_mec.md %}">Gestão Presente / SGP 2.0</a> (MEC/UNESCO) e a integração de dados do Pé-de-Meia e da Busca Ativa Escolar.</li>
 </ol>
-
-<p class="lead">Atuei em ensino, pesquisa e extensão, do ensino técnico e médio ao superior: sala de aula, coordenação de EAD, artigos publicados e formações de extensão universitária (PENSA-RN, PROEX).</p>
-
-<p class="lead">Programas e políticas em que atuei ou atuo: Novo Ensino Médio e seus itinerários formativos (STEAM, formação técnica e profissional), BNCC e BNCC Computação, PNLD, Gestão Presente, Jovem de Futuro, Pé de Meia e Busca Ativa Escolar (integração de dados), Escola Digital e Conectada e Ceará Mais Digital.</p>
-
-<p class="lead">Trabalho na interface entre a formulação da política, a operação dos sistemas e a prestação de contas, com dados confiáveis e decisões que possam ser auditadas. Saeb, Ideb e Censo Escolar são matéria-prima do meu trabalho, do pipeline ao painel e à formação de quem vai usá-los. Base entre Natal e São Paulo.</p>
-
-<nav class="btns" aria-label="Contato e perfis">
-  <a href="mailto:carlosarturguimaraes@protonmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>E-mail</a>
-  <a href="https://www.linkedin.com/in/carlosarturguimaraes" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn<span class="sr-only"> (abre em nova aba)</span></a>
-  <a href="http://lattes.cnpq.br/8972138029785555" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Lattes<span class="sr-only"> (abre em nova aba)</span></a>
-</nav>
-<p class="avail">Disponível para consultorias, assessorias técnicas e bancas.</p>
-
-<h2 class="sec">Instituições com quem trabalhei</h2>
-
-{% include org-wall.liquid %}
 
 <h2 class="sec" id="como-trabalho">Como trabalho</h2>
 
-<p class="sum">Trabalho em quatro etapas encadeadas, em que a saída de cada uma é a entrada da seguinte. No <strong>diagnóstico</strong>, mapeio fontes, fluxos de dados e maturidade de governança (DAMA-DMBOK, ISO/IEC 38500). Na <strong>arquitetura</strong>, defino modelo de dados, regras de negócio, interoperabilidade, papéis e responsabilidades (RACI), com LGPD desde o desenho. Na <strong>implantação</strong>, construo pipelines, sistemas e rotinas junto das equipes da rede, com formação de quem opera. Nos <strong>indicadores</strong>, entrego um catálogo comparável, painéis para secretarias, regionais e escolas e monitoramento contínuo: a evidência de que a mudança chegou à escola.</p>
+<p class="sum">Cada projeto passa por quatro etapas encadeadas, e a última alimenta de novo a primeira:</p>
 
-<h2 class="sec" id="formacao">Formação</h2>
+<ol class="st">
+  <li><strong>Diagnóstico:</strong> o problema educacional a resolver, as fontes e os fluxos de dados e a maturidade de governança (DAMA-DMBOK, ISO/IEC 38500).</li>
+  <li><strong>Arquitetura:</strong> modelo de dados, regras de negócio, interoperabilidade e papéis e responsabilidades (RACI), com LGPD desde o desenho.</li>
+  <li><strong>Implantação:</strong> pipelines, sistemas e rotinas construídos com as equipes da rede, com formação de quem vai operar.</li>
+  <li><strong>Monitoramento, avaliação e aprendizagem:</strong> catálogo de indicadores comparável, painéis para secretarias, regionais e escolas, e ciclos de revisão que devolvem o que se aprendeu ao desenho da política.</li>
+</ol>
 
-<p class="sum">Mestre em Inovação em Tecnologias Educacionais (PPGITE/UFRN), bacharel em Gestão de Políticas Públicas (UFRN), licenciado em Filosofia (UFRN) e com MBA em Redes de Computadores (ESAB). Em curso: bacharelado em Ciência de Dados (UNIVESP) e Residência em Inteligência Artificial (Eldorado e PUC-Campinas).</p>
+<h2 class="sec">Instituições com quem trabalhei</h2>
+
+<p class="sum">Esse trabalho foi feito com governos, organismos multilaterais, terceiro setor, empresas e universidades:</p>
+
+{% include org-wall.liquid %}
 
 <h2 class="sec" id="trajetoria">Trajetória</h2>
 
-<p class="sum">Comecei em sala de aula, como professor da rede estadual do Rio Grande do Norte, e passei nove anos na educação a distância (2012–2021), coordenando tutoria e mediadores no IMD/UFRN e no IFRN, com passagens pela UNIFACEX, pela SMS Natal e pela Kroton · Pitágoras. De 2020 a 2025, trabalhei com dados, produto e política educacional no SmartMetropolis (IMD), no HUB-UnB/Ebserh, na Brasscom, com o MEC e o Banco Mundial, no Instituto Unibanco (SIGAE) e com a OEI no Recife (EducaCode). Desde 2025, atuo em consultoria de governança de dados e IA: MEC e UNESCO (Gestão Presente / SGP 2.0), Hachura e ImagiMaker (TRILHA-IA), Tomara, Instituto Sapien (Goiás 2050), SEPLAG-CE com o BID (Ceará Mais Digital) e OEI com a SEDUC-RS (redução da evasão escolar).</p>
+<p class="sum">Comecei como professor da rede estadual do Rio Grande do Norte, na Educação Profissional e Tecnológica (EPT). De 2012 a 2021, atuei na educação a distância. No Instituto Metrópole Digital (IMD/UFRN), coordenei a tutoria e os professores mediadores em cursos técnicos, de graduação e de pós-graduação, produzi material didático para cursos técnicos a distância e coordenei projetos no GAMEDU, de jogos digitais e educação (2014–2017). No IFRN, fui professor mediador e coordenador de tutoria (2018–2021). Nesse período também passei pela UNIFACEX, pela SMS Natal e pela Kroton · Pitágoras.</p>
+
+<p class="sum">De 2020 a 2025, trabalhei com dados, produto e política educacional no SmartMetropolis (IMD), no HUB-UnB/Ebserh, na Brasscom, com o MEC e o Banco Mundial, no Instituto Unibanco (SIGAE) e com a OEI no Recife (EducaCode). Desde 2025, atuo em consultoria de governança de dados, MEL e IA, em projetos com MEC e UNESCO (Gestão Presente / SGP 2.0), Hachura e ImagiMaker (TRILHA-IA), Tomara, Instituto Sapien (Goiás 2050), SEPLAG-CE e BID (Ceará Mais Digital) e OEI e SEDUC-RS (redução da evasão escolar).</p>
+
+<h2 class="sec" id="formacao">Formação</h2>
+
+<p class="sum">Mestre em Inovação em Tecnologias Educacionais (PPGITE/UFRN), bacharel em Gestão de Políticas Públicas (UFRN), licenciado em Filosofia (UFRN) e com MBA em Redes de Computadores (ESAB). Em curso: Ciência de Dados (UNIVESP) e Residência em Inteligência Artificial (Eldorado e PUC-Campinas).</p>
 
 <details class="ct-wrap">
 <summary>Competências técnicas</summary>
@@ -125,4 +140,13 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 </div>
 </details>
 
-<p class="foot"><span>Contato: <a href="mailto:carlosarturguimaraes@protonmail.com">carlosarturguimaraes@protonmail.com</a></span><a href="{{ '/en/' | relative_url }}" hreflang="en">🌐 English</a></p>
+<p class="close"><strong>Tem um projeto de inovação, tecnologia ou dados na sua rede ou no seu programa?</strong> Conte em poucas linhas o contexto e o prazo, e respondo com uma proposta de conversa.</p>
+
+<nav class="btns" aria-label="Contato e perfis">
+  <a href="mailto:carlosarturguimaraes@protonmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>E-mail</a>
+  <a href="https://www.linkedin.com/in/carlosarturguimaraes" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn<span class="sr-only"> (abre em nova aba)</span></a>
+  <a href="http://lattes.cnpq.br/8972138029785555" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Lattes<span class="sr-only"> (abre em nova aba)</span></a>
+</nav>
+<p class="avail">Disponível para consultorias, assessorias técnicas e bancas. Base entre Natal e São Paulo.</p>
+
+<p class="foot"><a href="{{ '/en/' | relative_url }}" hreflang="en">🌐 English</a></p>
