@@ -14,8 +14,8 @@ sms_natal:  {name: "SMS Natal · Prefeitura do Natal", logo: assets/img/logos/sm
 brasscom:   {name: "Brasscom", logo: assets/img/logos/brasscom.png, sq: 1.94, group: priv}
 tomara:     {name: "Tomara! Educação e Cultura", logo: assets/img/logos/tomara.png, sq: 0.99, group: priv}
 hachura:    {name: "Hachura", logo: assets/img/logos/hachura.png, sq: 0.88, group: priv}
-imagimaker: {name: "ImagiMaker", logo: assets/img/logos/imagimaker.png, sq: 1.22, group: priv}
-kroton:     {name: "Kroton · Pitágoras", logo: assets/img/logos/kroton.png, sq: 1.39, group: priv}
+imagimaker: {name: "ImagiMaker", logo: assets/img/logos/imagimaker.png, sq: 1.22}
+cogna:      {name: "Cogna · Pitágoras", logo: assets/img/logos/cogna.png, sq: 1.68, group: priv}
 unifacex:   {name: "UNIFACEX", logo: assets/img/logos/unifacex.png, sq: 2.18, group: priv}
 unibanco:   {name: "Instituto Unibanco", logo: assets/img/logos/unibanco.png, sq: 0.94, group: ter}
 sapien:     {name: "Instituto Sapien", logo: assets/img/logos/sapien.png, sq: 1.56, group: ter}

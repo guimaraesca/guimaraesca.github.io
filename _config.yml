@@ -21,7 +21,7 @@ footer_text: >
 keywords: governança de dados, EMIS, interoperabilidade, DAMA-DMBOK, ISO/IEC 38500, COBIT, LGPD, e-PING, arquitetura de dados, IA generativa, LLM, RAG, pipeline, Product Owner, learning analytics, BigQuery, educação pública
 lang: pt-BR # idioma do site
 icon: 🟥 # favicon (emoji)
-apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
+apple_touch_icon: apple-touch-icon.png # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
 
 url: https://guimaraesca.github.io # base hostname & protocol
 baseurl: "" # root (user site guimaraesca.github.io)
