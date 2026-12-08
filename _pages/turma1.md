@@ -32,7 +32,7 @@ sitemap: false
     <span>Checklist funcional · cerca de 15 minutos, sem nota. Marque o que você já faz sozinha hoje.</span>
     <i class="t1-go" aria-hidden="true">Abrir formulário →</i><i class="sr-only"> (abre em nova aba)</i>
   </a>
-  <a class="t1-card" href="{{ '/assets/pdf/turma1-nivel1-slides.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
+  <a class="t1-card" href="{{ '/turma1/slides.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
     <i class="t1-ico" aria-hidden="true">📊</i>
     <b>2 · Slides do encontro</b>
     <span>Apresentação completa dos três encontros, para acompanhar a aula e revisar depois.</span>
