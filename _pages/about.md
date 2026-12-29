@@ -133,7 +133,7 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 
 <h2 class="sec" id="recursos">Para usar em aula</h2>
 
-<p class="sum"><a href="{{ '/recursos/' | relative_url }}">Recursos digitais</a>, com guias, planilhas e aulas para baixar, e <a href="{{ '/cursos/' | relative_url }}">cursos abertos</a>, a começar por <a href="{{ '/cursos/projeto-de-redes/' | relative_url }}">Projeto de Redes</a>.</p>
+<p class="sum"><a href="{{ '/recursos/' | relative_url }}">Recursos digitais</a>, com guias, planilhas e aulas para baixar, e <a href="{{ '/cursos/' | relative_url }}">cursos abertos</a>, a começar por <a href="{{ '/cursos/projeto-de-redes/' | relative_url }}">Projeto de Redes</a>. E o jogo <a href="{{ '/arrow/' | relative_url }}">Arrow</a>, para aprender vetores no navegador, com 13 fases.</p>
 
 <details class="ct-wrap">
 <summary>Competências técnicas</summary>
