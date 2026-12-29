@@ -77,7 +77,7 @@
   orgs: [rn]
   details: >-
     Início da trajetória: docência na rede estadual potiguar. Dali surgiu o grupo de estudos que
-    inspirou o livro <a href="/colossus/">Colossus</a>.
+    inspirou o livro <a href="/colossus/">Colossus</a>. <a href="/cenep/">A história completa</a>.
   role_en: "Teacher in the Rio Grande do Norte state network"
   details_en: "Where it started: teaching in the state network. A study group from that time inspired the book <a href=\"/colossus/\">Colossus</a>."
 - name: UNIFACEX
@@ -86,7 +86,7 @@
   role: Professor de ensino superior (TI/Computação)
   orgs: [unifacex]
   details: >-
-    Disciplinas de Tecnologia da Informação e Computação em cursos de graduação, em Natal.
+    Disciplinas de Tecnologia da Informação e Computação em cursos de graduação, em Natal. <a href="/ensino-superior/">Turmas e trabalhos</a>.
   role_en: "Higher-education lecturer (IT/Computing)"
   details_en: "IT and Computing courses in undergraduate programs in Natal."
 - name: GAMEDU · IMD/UFRN
@@ -96,7 +96,7 @@
   orgs: [gamedu, imd]
   details: >-
     Jogos digitais, pensamento computacional e formação docente no Instituto Metrópole Digital,
-    incluindo as edições do Desafio GamEdu. Detalhes no <a href="/projects/6_imd/">case IMD/UFRN</a>.
+    incluindo as edições do Desafio GamEdu. Detalhes no <a href="/projects/6_imd/">case IMD/UFRN</a> e na <a href="/gamedu/">história do GAMEDU</a>.
   role_en: "Project Coordinator in digital games"
   details_en: "Digital games, computational thinking and teacher training at the Metrópole Digital Institute, including the GamEdu Challenge editions."
 - name: IFRN
@@ -106,7 +106,7 @@
   orgs: [ifrn]
   details: >-
     Mediação pedagógica e coordenação de tutoria em cursos a distância do Instituto Federal do
-    Rio Grande do Norte.
+    Rio Grande do Norte. <a href="/ensino-superior/#ifrn">Como funcionava</a>.
   role_en: "Online Tutor and Tutoring Coordinator (distance learning)"
   details_en: "Pedagogical mediation and tutoring coordination in distance courses at the Federal Institute of Rio Grande do Norte."
 - name: Kroton · Pitágoras
@@ -115,6 +115,6 @@
   role: Coordenador Geral de Polo (Natal/RN)
   orgs: [cogna]
   details: >-
-    Coordenação geral de um polo de educação a distância da Faculdade Pitágoras em Natal.
+    Coordenação geral de um polo de educação a distância da Faculdade Pitágoras em Natal. <a href="/ensino-superior/#polo">O que o cargo reunia</a>.
   role_en: "General Coordinator of a learning center (Natal)"
   details_en: "General coordination of a Faculdade Pitágoras distance-learning center in Natal."

@@ -33,6 +33,8 @@ orgs: [imd, ufrn]
 
 **Publicações relacionadas.** *Arrow* (WIE/SBC, 2019) · PENSA-RN (RBIE e EduComp/SBC, 2021) · revisão sistemática sobre learning analytics e predição de desempenho (Ctrl+E, 2020) — ver a [página de publicações]({{ '/publications/' | relative_url }}).
 
+**Para ler por inteiro.** [IMD: nove anos nos cursos técnicos]({{ '/imd/' | relative_url }}) · [A história do GAMEDU, com os jogos]({{ '/gamedu/' | relative_url }}) · [Recursos para baixar]({{ '/recursos/' | relative_url }})
+
 **Síntese.** Antes dos dados e da IA veio a **sala de aula**: saber como professor e estudante usam a tecnologia é o que mantém meus modelos e painéis presos ao mundo real.
 
 {% include case-nav.liquid %}

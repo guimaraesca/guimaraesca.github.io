@@ -117,9 +117,23 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 
 <p class="sum">De 2020 a 2025, levei essa base para dados, produto e política educacional no SmartMetropolis (IMD), no HUB-UnB/Ebserh, na Brasscom, com o MEC e o Banco Mundial, no Instituto Unibanco (SIGAE) e com a OEI no Recife (EducaCode). Desde 2025, atuo como consultor nos três eixos, em projetos com MEC e UNESCO (Gestão Presente / SGP 2.0), Hachura e ImagiMaker (TRILHA-IA), Tomara, Instituto Sapien (Goiás 2050), SEPLAG-CE e BID (Ceará Mais Digital) e OEI e SEDUC-RS (redução da evasão escolar).</p>
 
+<nav class="btns" aria-label="Páginas da trajetória">
+  <a href="{{ '/trajetoria/' | relative_url }}"><i class="fa-solid fa-route" aria-hidden="true"></i>Trajetória completa</a>
+  <a href="{{ '/cenep/' | relative_url }}">CENEP</a>
+  <a href="{{ '/imd/' | relative_url }}">IMD/UFRN</a>
+  <a href="{{ '/gamedu/' | relative_url }}">GAMEDU</a>
+  <a href="{{ '/ensino-superior/' | relative_url }}">Ensino superior</a>
+  <a href="{{ '/curriculo-digital/' | relative_url }}">Currículo digital</a>
+  <a href="{{ '/dados-publicos/' | relative_url }}">Dados públicos</a>
+</nav>
+
 <h2 class="sec" id="formacao">Formação</h2>
 
-<p class="sum">A formação acompanha os três eixos: mestre em Inovação em Tecnologias Educacionais (PPGITE/UFRN), bacharel em Gestão de Políticas Públicas (UFRN), licenciado em Filosofia (UFRN) e com MBA em Redes de Computadores (ESAB). Em curso: Ciência de Dados (UNIVESP) e Residência em Inteligência Artificial (Eldorado e PUC-Campinas).</p>
+<p class="sum">A formação acompanha os três eixos: mestre em Inovação em Tecnologias Educacionais (PPGITE/UFRN), bacharel em Gestão de Políticas Públicas (UFRN), licenciado em Filosofia (UFRN) e com MBA em Redes de Computadores (ESAB). Em curso: Ciência de Dados (UNIVESP) e Residência em Inteligência Artificial (Eldorado e PUC-Campinas). <a href="{{ '/formacao/' | relative_url }}">Formação e pesquisa em detalhe</a>.</p>
+
+<h2 class="sec" id="recursos">Para usar em aula</h2>
+
+<p class="sum"><a href="{{ '/recursos/' | relative_url }}">Recursos digitais</a>, com guias, planilhas e aulas para baixar, e <a href="{{ '/cursos/' | relative_url }}">cursos abertos</a>, a começar por <a href="{{ '/cursos/projeto-de-redes/' | relative_url }}">Projeto de Redes</a>.</p>
 
 <details class="ct-wrap">
 <summary>Competências técnicas</summary>
