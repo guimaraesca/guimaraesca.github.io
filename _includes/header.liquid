@@ -129,6 +129,13 @@
             <a class="nav-link nav-cv{% if page.url == '/cv/' %} is-active{% endif %}" href="{{ '/cv/' | relative_url }}">CV</a>
           </li>
           {% endunless %}
+          {% if site.single_page and page.lang != 'en' %}
+          <!-- Mesmo menu das páginas da trajetória -->
+          <li class="nav-item"><a class="nav-link" href="{{ '/trajetoria/' | relative_url }}">Trajetória</a></li>
+          <li class="nav-item"><a class="nav-link" href="{{ '/formacao/' | relative_url }}">Formação</a></li>
+          <li class="nav-item"><a class="nav-link" href="{{ '/recursos/' | relative_url }}">Para ensinar</a></li>
+          <li class="nav-item {% if page.url == '/consultoria/' %}active{% endif %}"><a class="nav-link" href="{{ '/consultoria/' | relative_url }}">Consultoria</a></li>
+          {% endif %}
           <!-- Seletor de idioma -->
           {%- if page.lang == 'en' -%}
             {%- assign lang_href = page.alt | default: '/' -%}{%- assign lang_lbl = 'PT' -%}{%- assign lang_t = 'Versão em português' -%}
