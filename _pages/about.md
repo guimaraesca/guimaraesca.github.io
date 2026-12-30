@@ -129,11 +129,11 @@ html[data-theme="dark"] .btns a{border-color:#8c9bff}
 
 <h2 class="sec" id="formacao">Formação</h2>
 
-<p class="sum">A formação acompanha os três eixos: mestre em Inovação em Tecnologias Educacionais (PPGITE/UFRN), bacharel em Gestão de Políticas Públicas (UFRN), licenciado em Filosofia (UFRN) e com MBA em Redes de Computadores (ESAB). Em curso: Ciência de Dados (UNIVESP) e Residência em Inteligência Artificial (Eldorado e PUC-Campinas). <a href="{{ '/formacao/' | relative_url }}">Formação e pesquisa em detalhe</a>.</p>
+<p class="sum">A formação acompanha os três eixos: mestre em Inovação em Tecnologias Educacionais (PPGITE/UFRN), bacharel em Gestão de Políticas Públicas (UFRN), licenciado em Filosofia (UFRN) e com MBA em Redes de Computadores (ESAB). Em curso: Ciência de Dados (UNIVESP) e Residência em Inteligência Artificial (Eldorado e PUC-Campinas). <a href="{{ '/formacao/' | relative_url }}">Formação e pesquisa em detalhe</a>. A dissertação de mestrado tem uma <a href="{{ '/dissertacao/' | relative_url }}">edição para ler na tela</a>, com sete capítulos ilustrados.</p>
 
 <h2 class="sec" id="recursos">Para usar em aula</h2>
 
-<p class="sum"><a href="{{ '/recursos/' | relative_url }}">Recursos digitais</a>, com guias, planilhas e aulas para baixar, e <a href="{{ '/cursos/' | relative_url }}">cursos abertos</a>, a começar por <a href="{{ '/cursos/projeto-de-redes/' | relative_url }}">Projeto de Redes</a>. E o jogo <a href="{{ '/arrow/' | relative_url }}">Arrow</a>, para aprender vetores no navegador, com 13 fases.</p>
+<p class="sum"><a href="{{ '/recursos/' | relative_url }}">Recursos digitais</a>, com guias, planilhas e aulas para baixar, e <a href="{{ '/cursos/' | relative_url }}">cursos abertos</a>, a começar por <a href="{{ '/cursos/projeto-de-redes/' | relative_url }}">Projeto de Redes</a>. E o jogo <a href="{{ '/arrow/' | relative_url }}">Arrow</a>, para aprender vetores no navegador, com 13 fases. Para planejar, há <a href="{{ '/dissertacao/produto/' | relative_url }}">40 habilidades de computação da BNCC</a>, cada uma com uma ideia de jogo.</p>
 
 <details class="ct-wrap">
 <summary>Competências técnicas</summary>

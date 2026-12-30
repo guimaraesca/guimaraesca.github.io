@@ -1,0 +1,8 @@
+(function(){var d=document,r=d.documentElement,b=d.getElementById('tema'),m=matchMedia('(prefers-color-scheme:dark)');
+function esc(){return r.dataset.t?r.dataset.t==='escuro':m.matches}function ic(){b.firstElementChild.textContent=esc()?'☼':'☾'}
+b.onclick=function(){r.dataset.t=esc()?'claro':'escuro';try{localStorage.setItem('tema-livro',r.dataset.t)}catch(e){}ic()};ic();m.addEventListener&&m.addEventListener('change',ic);
+var as=[].slice.call(d.querySelectorAll('.ind a')),hs=as.map(function(a){return a.hash==='#topo'?d.querySelector('h1'):d.getElementById(a.hash.slice(1))});
+function mk(){var k=0;hs.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<innerHeight*.35)k=i});as.forEach(function(a,i){a.classList.toggle('at',i===k)})}if(as.length){addEventListener('scroll',mk,{passive:true});mk()}
+var c=d.getElementById('cop');if(c&&navigator.clipboard){c.hidden=false;c.onclick=function(){navigator.clipboard.writeText(d.getElementById('cit').innerText).then(function(){c.textContent='Citação copiada'},function(){c.textContent='Selecione o texto acima e copie'})}}
+var f=d.querySelector('.fil');if(f){f.hidden=false;var ls=[].slice.call(d.querySelectorAll('.tax li')),n=function(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()},tx=ls.map(function(l){return n(l.textContent)});
+var go=function(){var a=f.querySelector('[name=a]:checked').value,e=f.querySelector('[name=b]:checked').value,q=n(d.getElementById('q').value.trim()),k=0;ls.forEach(function(l,i){var o=(!a||l.dataset.a===a)&&(!e||l.dataset.b===e)&&(!q||tx[i].indexOf(q)>-1);l.hidden=!o;k+=o});d.getElementById('ct').textContent=k===1?'1 habilidade':k+' habilidades';d.querySelector('.vz').hidden=k>0};f.addEventListener('input',go);go()}})();
