@@ -19,5 +19,9 @@ Construído com **[al-folio](https://github.com/alshedivat/al-folio)** (Jekyll),
 - Currículo: `_data/cv.yml`
 - Identidade/configuração: `_config.yml`
 
+## Cursos
+- [Alfabetização Digital Básica no Setor Público — Turma EGPCE, 08 a 10/12/2026](cursos/alfabetizacao-digital-egpce-2026/README.md)
+  (no site: https://guimaraesca.github.io/cursos/alfabetizacao-digital-egpce-2026/)
+
 Integridade: sem valores em R$, sem CPF/dados pessoais; logos de terceiros como texto;
 a menção honrosa do Google Play (projeto "Lucy") consta como orientação da estudante.
